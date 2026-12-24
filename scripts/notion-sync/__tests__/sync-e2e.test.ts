@@ -48,7 +48,8 @@ function makeNotionPage(params: {
   status?: string;
   tags?: string[];
   tagType?: 'multi_select' | 'select';
-  language?: string;
+  languages?: string[];
+  languageType?: 'multi_select' | 'select';
   coverUrl?: string;
 }) {
   const createdTime = params.createdTime ?? '2026-12-10T08:00:00.000Z';
@@ -57,6 +58,11 @@ function makeNotionPage(params: {
     params.tagType === 'select'
       ? { type: 'select', select: { name: tags[0] } }
       : { type: 'multi_select', multi_select: tags.map((name) => ({ name })) };
+  const languages = params.languages ?? ['中文'];
+  const langProp =
+    params.languageType === 'select'
+      ? { type: 'select', select: { name: languages[0] } }
+      : { type: 'multi_select', multi_select: languages.map((name) => ({ name })) };
 
   return {
     id: params.id,
@@ -73,7 +79,7 @@ function makeNotionPage(params: {
       CreatedAt: { type: 'created_time', created_time: createdTime },
       LastEdit: { type: 'last_edited_time', last_edited_time: params.lastEditedTime },
       Tag: tagProp,
-      Language: { type: 'select', select: { name: params.language ?? 'zh-CN' } },
+      Language: langProp,
     },
   };
 }
@@ -103,7 +109,8 @@ describe('runSync end-to-end incremental lifecycle', () => {
         lastEditedTime: '2026-12-20T11:00:00.000Z',
         tags: ['EnglishTag'],
         tagType: 'select',
-        language: 'en',
+        languages: ['English', '日本語'],
+        languageType: 'multi_select',
       }),
     ];
 
@@ -199,7 +206,7 @@ describe('runSync end-to-end incremental lifecycle', () => {
       'utf8',
     );
     expect(betaContent).toContain('[alpha](/posts/alpha-post)');
-    expect(betaContent).toContain('language: "en"');
+    expect(betaContent).toContain('languages:\n  - "English"\n  - "日本語"');
     expect(betaContent).toContain('- "EnglishTag"');
     expect(betaContent).toContain('publishedAt: "2026-12-10T08:00:00.000Z"');
     expect(betaContent).toContain('updatedAt: "2026-12-20T11:00:00.000Z"');

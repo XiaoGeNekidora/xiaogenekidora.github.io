@@ -434,8 +434,13 @@ export function buildFrontmatter(
     `updatedAt: ${yamlQuote(meta.updatedAt ?? meta.lastEditedTime)}`,
   ];
 
-  if (meta.language) {
-    lines.push(`language: ${yamlQuote(meta.language)}`);
+  if (meta.languages.length > 0) {
+    lines.push('languages:');
+    for (const lang of meta.languages) {
+      lines.push(`  - ${yamlQuote(lang)}`);
+    }
+  } else {
+    lines.push('languages: []');
   }
 
   if (meta.tags.length > 0) {

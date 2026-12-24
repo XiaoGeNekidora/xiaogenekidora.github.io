@@ -4,7 +4,12 @@ import { Image } from 'astro:assets';
 import BaseLayout from './BaseLayout.astro';
 import TableOfContents from '../components/TableOfContents.astro';
 import { getTagMeta } from '../tags.config';
-import { estimateReadingMinutes, getPostSlug, type PostEntry } from '../utils/posts';
+import {
+  estimateReadingMinutes,
+  getPostLanguages,
+  getPostSlug,
+  type PostEntry,
+} from '../utils/posts';
 import { formatDate, withBase } from '../utils/url';
 
 interface Props {
@@ -16,6 +21,7 @@ interface Props {
 
 const { post, headings, prevPost, nextPost } = Astro.props;
 const readingMinutes = estimateReadingMinutes(post.body);
+const languages = getPostLanguages(post);
 const hasToc = headings.some((h) => h.depth >= 1 && h.depth <= 3);
 const showUpdated =
   post.data.updatedAt &&
@@ -24,7 +30,7 @@ const showUpdated =
 
 <BaseLayout title={post.data.title} description={post.data.summary}>
   <div class:list={['post-shell', { 'has-toc': hasToc }]}>
-    <article class="post-article" lang={post.data.language}>
+    <article class="post-article" lang={languages[0]}>
       <header class="post-header">
         <div class="post-card-meta">
           <time datetime={post.data.publishedAt.toISOString()}>
@@ -41,10 +47,17 @@ const showUpdated =
           <span>·</span>
           <span>{readingMinutes} min</span>
           {
-            post.data.language && (
+            languages.length > 0 && (
               <>
                 <span>·</span>
-                <span class="lang-badge">{post.data.language}</span>
+                {languages.map((lang) => (
+                  <a
+                    class="lang-badge"
+                    href={withBase(`/languages/${encodeURIComponent(lang)}`)}
+                  >
+                    {lang}
+                  </a>
+                ))}
               </>
             )
           }

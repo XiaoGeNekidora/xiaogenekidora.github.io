@@ -62,3 +62,24 @@ export function collectTags(
     .map(([tag, count]) => ({ tag, count }))
     .sort((a, b) => b.count - a.count || a.tag.localeCompare(b.tag, 'zh-CN'));
 }
+
+export function getPostLanguages(post: PostEntry): string[] {
+  if (post.data.languages && post.data.languages.length > 0) {
+    return post.data.languages;
+  }
+  return post.data.language ? [post.data.language] : [];
+}
+
+export function collectLanguages(
+  posts: PostEntry[],
+): Array<{ language: string; count: number }> {
+  const counts = new Map<string, number>();
+  for (const post of posts) {
+    for (const lang of getPostLanguages(post)) {
+      counts.set(lang, (counts.get(lang) ?? 0) + 1);
+    }
+  }
+  return [...counts.entries()]
+    .map(([language, count]) => ({ language, count }))
+    .sort((a, b) => b.count - a.count || a.language.localeCompare(b.language, 'zh-CN'));
+}

@@ -3,7 +3,8 @@ title: "Truly Asia Experience"
 slug: "truly-asia-exp"
 publishedAt: "2026-05-14T08:19:00.000Z"
 updatedAt: "2026-12-24T04:44:00.000Z"
-language: "中文"
+languages:
+  - "中文"
 tags:
   - "Journey"
 notionId: "360000f0-b096-806e-9ab7-f083b12e3e23"

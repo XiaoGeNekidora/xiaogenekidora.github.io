@@ -3,7 +3,10 @@ title: "测试"
 slug: "test"
 publishedAt: "2026-12-24T05:54:00.000Z"
 updatedAt: "2026-12-24T06:13:00.000Z"
-language: "中文"
+languages:
+  - "中文"
+  - "日本語"
+  - "English"
 tags:
   - "Test"
 notionId: "440000f0-b096-80d5-bd46-d6c5a82cc696"

@@ -462,6 +462,8 @@ img {
 }
 
 .lang-badge {
+  display: inline-flex;
+  align-items: center;
   padding: 0.08rem 0.45rem;
   border-radius: 6px;
   border: 1px solid var(--border);
@@ -471,6 +473,264 @@ img {
   font-size: 0.74rem;
   font-weight: 500;
   line-height: 1.4;
+  transition: color 0.15s ease, border-color 0.15s ease, background-color 0.15s ease;
+}
+
+a.lang-badge:hover {
+  color: var(--accent);
+  border-color: color-mix(in srgb, var(--accent) 45%, var(--border));
+  background: var(--accent-soft);
+}
+
+/* Homepage two-column shell + right sidebar */
+.home-shell {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 2.25rem;
+  align-items: start;
+}
+
+@media (min-width: 1024px) {
+  .home-shell {
+    grid-template-columns: minmax(0, var(--content-max)) 272px;
+    justify-content: center;
+  }
+}
+
+.home-main {
+  min-width: 0;
+}
+
+.home-sidebar {
+  display: grid;
+  gap: 1.15rem;
+}
+
+@media (min-width: 1024px) {
+  .home-sidebar {
+    position: sticky;
+    top: 88px;
+  }
+}
+
+.sidebar-card {
+  padding: 1.1rem 1.15rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+}
+
+.sidebar-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.85rem;
+}
+
+.sidebar-card-title {
+  margin: 0;
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.sidebar-card-more {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  transition: color 0.15s ease;
+}
+
+.sidebar-card-more:hover {
+  color: var(--accent);
+}
+
+.sidebar-empty {
+  margin: 0;
+  font-size: 0.88rem;
+  color: var(--text-muted);
+}
+
+/* Lively Fun Fact card */
+.fun-fact-card {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at top right, color-mix(in srgb, #f59e0b 14%, transparent), transparent 62%),
+    radial-gradient(circle at bottom left, color-mix(in srgb, var(--accent) 10%, transparent), transparent 60%),
+    var(--surface);
+  border-color: color-mix(in srgb, #f59e0b 28%, var(--border));
+}
+
+[data-theme='dark'] .fun-fact-card {
+  background:
+    radial-gradient(circle at top right, color-mix(in srgb, #f59e0b 18%, transparent), transparent 62%),
+    radial-gradient(circle at bottom left, color-mix(in srgb, var(--accent) 16%, transparent), transparent 60%),
+    var(--surface);
+  border-color: color-mix(in srgb, #f59e0b 32%, var(--border));
+}
+
+.fun-fact-sparkle {
+  color: #f59e0b;
+  display: inline-block;
+  animation: fun-fact-twinkle 2.8s ease-in-out infinite;
+}
+
+@keyframes fun-fact-twinkle {
+  0%, 100% {
+    transform: scale(1) rotate(0deg);
+    opacity: 0.9;
+  }
+  50% {
+    transform: scale(1.22) rotate(18deg);
+    opacity: 1;
+  }
+}
+
+.fun-fact-shuffle {
+  appearance: none;
+  width: 28px;
+  height: 28px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: color-mix(in srgb, var(--surface) 80%, transparent);
+  color: var(--text-muted);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: color 0.15s ease, border-color 0.15s ease, transform 0.15s ease, background-color 0.15s ease;
+}
+
+.fun-fact-shuffle:hover {
+  color: var(--accent);
+  border-color: color-mix(in srgb, var(--accent) 45%, var(--border));
+  background: var(--accent-soft);
+}
+
+.fun-fact-shuffle.is-spinning svg {
+  animation: fun-fact-spin 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes fun-fact-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.fun-fact-text {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.62;
+  color: var(--text);
+  transition: opacity 0.18s ease, transform 0.18s ease;
+}
+
+.fun-fact-text.is-swapping {
+  opacity: 0;
+  transform: translateY(4px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fun-fact-sparkle,
+  .fun-fact-shuffle.is-spinning svg {
+    animation: none;
+  }
+  .fun-fact-text {
+    transition: none;
+  }
+}
+
+/* GitHub-style tag distribution bar & single-column list */
+.tag-bar {
+  display: flex;
+  width: 100%;
+  height: 9px;
+  border-radius: 999px;
+  overflow: hidden;
+  gap: 2px;
+  background: var(--surface-muted);
+  margin-bottom: 0.9rem;
+}
+
+.tag-bar-segment {
+  display: block;
+  min-width: 6px;
+  transition: filter 0.15s ease, opacity 0.15s ease;
+}
+
+.tag-bar-segment:hover {
+  filter: brightness(1.12);
+}
+
+.tag-stats-list,
+.lang-filter-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.2rem;
+}
+
+.tag-stats-row,
+.lang-filter-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  padding: 0rem 0.5rem;
+  margin: 0 -0.5rem;
+  border-radius: 8px;
+  font-size: 0.87rem;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.tag-stats-row:hover,
+.lang-filter-row:hover {
+  background: var(--surface-muted);
+}
+
+.tag-stats-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-width: 0;
+}
+
+.tag-stats-name {
+  font-weight: 600;
+  color: var(--text);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.tag-stats-row:hover .tag-stats-name,
+.lang-filter-row:hover .lang-filter-name {
+  color: var(--accent);
+}
+
+.tag-stats-pct,
+.lang-filter-count {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.lang-filter-name {
+  font-weight: 500;
+  color: var(--text);
+}
+
+.lang-filter-count {
+  padding: 0.06rem 0.48rem;
+  border-radius: 999px;
+  background: var(--surface-muted);
 }
 
 /* Post layout with sticky TOC */

@@ -3,7 +3,8 @@ title: "Asynchronous game development"
 slug: "async-game-dev"
 publishedAt: "2026-11-14T03:20:00.000Z"
 updatedAt: "2026-12-24T04:42:00.000Z"
-language: "中文"
+languages:
+  - "中文"
 tags:
   - "Gamedev"
 notionId: "418000f0-b096-80ed-93a1-d7ce1235643c"

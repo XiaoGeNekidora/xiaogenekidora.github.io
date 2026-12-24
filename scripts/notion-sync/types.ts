@@ -63,7 +63,7 @@ export interface NotionPageMeta {
   lastEditedTime: string;
   updatedAt?: string;
   tags: string[];
-  language?: string;
+  languages: string[];
   category?: string;
   summary?: string;
   coverUrl?: string;

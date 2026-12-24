@@ -1,0 +1,96 @@
+---
+import { FUN_FACTS } from '../fun-facts.config';
+
+const factsJson = JSON.stringify(FUN_FACTS);
+const initialFact = FUN_FACTS[0] ?? 'Hello, world!';
+---
+
+<section class="sidebar-card fun-fact-card" aria-label="Fun Fact">
+  <div class="sidebar-card-header">
+    <h2 class="sidebar-card-title">
+      <span class="fun-fact-sparkle" aria-hidden="true">✦</span>
+      <span>Fun Fact</span>
+    </h2>
+    <button
+      type="button"
+      class="fun-fact-shuffle"
+      aria-label="Show another fun fact"
+      title="Another one!"
+    >
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M21 12a9 9 0 1 1-2.64-6.36"></path>
+        <polyline points="21 3 21 9 15 9"></polyline>
+      </svg>
+    </button>
+  </div>
+
+  <p class="fun-fact-text" data-fun-fact-text>{initialFact}</p>
+  <script type="application/json" data-fun-facts set:html={factsJson} />
+</section>
+
+<script is:inline>
+  (function () {
+    const card = document.querySelector('.fun-fact-card');
+    if (!card) return;
+    const textEl = card.querySelector('[data-fun-fact-text]');
+    const dataEl = card.querySelector('[data-fun-facts]');
+    const btn = card.querySelector('.fun-fact-shuffle');
+    if (!textEl || !dataEl) return;
+
+    let facts = [];
+    try {
+      facts = JSON.parse(dataEl.textContent || '[]');
+    } catch {
+      return;
+    }
+    if (!Array.isArray(facts) || facts.length === 0) return;
+
+    const STORAGE_KEY = 'xgn-blog-last-fun-fact';
+
+    function pickIndex(avoidIdx) {
+      if (facts.length === 1) return 0;
+      let next = Math.floor(Math.random() * facts.length);
+      if (next === avoidIdx) {
+        next = (next + 1 + Math.floor(Math.random() * (facts.length - 1))) % facts.length;
+      }
+      return next;
+    }
+
+    function applyFact(idx, animate) {
+      const value = facts[idx];
+      if (!value) return;
+      try {
+        sessionStorage.setItem(STORAGE_KEY, String(idx));
+      } catch {}
+
+      if (animate) {
+        textEl.classList.add('is-swapping');
+        window.setTimeout(function () {
+          textEl.textContent = value;
+          textEl.classList.remove('is-swapping');
+        }, 160);
+      } else {
+        textEl.textContent = value;
+      }
+    }
+
+    let lastIdx = -1;
+    try {
+      const saved = Number(sessionStorage.getItem(STORAGE_KEY));
+      if (Number.isInteger(saved)) lastIdx = saved;
+    } catch {}
+
+    let currentIdx = pickIndex(lastIdx);
+    applyFact(currentIdx, false);
+
+    if (btn) {
+      btn.addEventListener('click', function () {
+        currentIdx = pickIndex(currentIdx);
+        applyFact(currentIdx, true);
+        btn.classList.remove('is-spinning');
+        void btn.offsetWidth;
+        btn.classList.add('is-spinning');
+      });
+    }
+  })();
+</script>

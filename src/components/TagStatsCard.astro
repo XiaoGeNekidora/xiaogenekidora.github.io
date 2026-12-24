@@ -1,0 +1,72 @@
+---
+import { getTagMeta } from '../tags.config';
+import { withBase } from '../utils/url';
+
+interface Props {
+  tags: Array<{ tag: string; count: number }>;
+}
+
+const { tags } = Astro.props;
+const total = tags.reduce((sum, item) => sum + item.count, 0);
+
+function formatPercent(value: number): string {
+  const fixed = value.toFixed(1);
+  return fixed.endsWith('.0') ? `${fixed.slice(0, -2)}%` : `${fixed}%`;
+}
+
+const stats = tags.map((item) => {
+  const rawPct = total > 0 ? (item.count / total) * 100 : 0;
+  return {
+    ...item,
+    color: getTagMeta(item.tag).color,
+    pct: rawPct,
+    pctLabel: formatPercent(rawPct),
+    href: withBase(`/tags/${encodeURIComponent(item.tag)}`),
+  };
+});
+---
+
+<section class="sidebar-card" aria-label="Tag statistics">
+  <div class="sidebar-card-header">
+    <h2 class="sidebar-card-title">Tags</h2>
+    <a class="sidebar-card-more" href={withBase('/tags')}>All →</a>
+  </div>
+
+  {
+    stats.length === 0 ? (
+      <p class="sidebar-empty">No tags yet.</p>
+    ) : (
+      <>
+        <div class="tag-bar" role="img" aria-label="Tag distribution bar">
+          {stats.map((item) => (
+            <a
+              class="tag-bar-segment"
+              href={item.href}
+              style={`flex-grow: ${item.count}; background-color: ${item.color};`}
+              title={`${item.tag}: ${item.pctLabel} (${item.count})`}
+              aria-label={`${item.tag}: ${item.pctLabel}`}
+            />
+          ))}
+        </div>
+
+        <ul class="tag-stats-list">
+          {stats.map((item) => (
+            <li>
+              <a
+                class="tag-stats-row"
+                href={item.href}
+                style={`--tag-color: ${item.color}`}
+              >
+                <span class="tag-stats-label">
+                  <span class="tag-dot" aria-hidden="true"></span>
+                  <span class="tag-stats-name">{item.tag}</span>
+                </span>
+                <span class="tag-stats-pct">{item.pctLabel}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </>
+    )
+  }
+</section>

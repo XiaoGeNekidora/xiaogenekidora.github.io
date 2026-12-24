@@ -217,7 +217,7 @@ describe('markdown transformer', () => {
       publishedAt: '2026-12-23',
       lastEditedTime: '2026-12-23T08:00:00.000Z',
       tags: ['Astro', '中文标签'],
-      language: 'zh-CN',
+      languages: ['中文', 'English'],
       updatedAt: '2026-12-24T04:00:00.000Z',
       category: 'Notes',
       summary: 'Line one summary',
@@ -232,7 +232,7 @@ describe('markdown transformer', () => {
     });
 
     expect(fm).toContain('title: "Title: with \\"quotes\\" & colon"');
-    expect(fm).toContain('language: "zh-CN"');
+    expect(fm).toContain('languages:\n  - "中文"\n  - "English"');
     expect(fm).toContain('updatedAt: "2026-12-24T04:00:00.000Z"');
     expect(fm).toContain('cover: "../../assets/posts/safe-title/cover.webp"');
     expect(fm).toContain('- "中文标签"');

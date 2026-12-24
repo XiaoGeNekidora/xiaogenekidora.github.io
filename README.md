@@ -31,7 +31,7 @@
 | `CreatedAt` | Created time 或 Date | 创建/发布日期（留空则回退为页面 `created_time`） |
 | `LastEdit` | Last edited time 或 Date | 最后编辑时间（同步时写入 `updatedAt`；增量比对仍以页面顶层 `last_edited_time` 为准） |
 | `Tag` | Multi-select 或 Select | 标签列表（同时兼容多选与单选） |
-| `Language` | Select、Status 或 Text | 贴文语言（如 `zh-CN`、`en`，会显示在文章卡片与详情页徽章，并设置 `<article lang="...">`） |
+| `Language` | Multi-select（兼容 Select / Status / Text） | 贴文语言列表（如 `中文`、`English`，支持多语言；卡片与详情页可点击按语言筛选） |
 
 > 提示：Notion API `2026-12-01` 的 `filter_properties` 会严格校验列名是否存在，因此默认未启用 `Category` / `Summary` / `Cover` 列。如果后续新增了这些列，再添加到 [notion.config.json](./notion.config.json) 的 `properties` 中即可；页面顶部 Cover（`page.cover`）无需配置列也会自动拉取。
 

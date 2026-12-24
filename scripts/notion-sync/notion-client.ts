@@ -153,23 +153,25 @@ function extractPageMeta(
     }
   }
 
-  let language: string | undefined;
+  const languages: string[] = [];
   if (p.language) {
     const langProp = props[p.language];
-    if (langProp?.type === 'select' && langProp.select && typeof langProp.select === 'object') {
+    if (langProp?.type === 'multi_select' && Array.isArray(langProp.multi_select)) {
+      for (const item of langProp.multi_select) {
+        if (item && typeof item === 'object' && typeof (item as { name?: unknown }).name === 'string') {
+          const name = (item as { name: string }).name.trim();
+          if (name) languages.push(name);
+        }
+      }
+    } else if (langProp?.type === 'select' && langProp.select && typeof langProp.select === 'object') {
       const name = (langProp.select as { name?: unknown }).name;
-      if (typeof name === 'string' && name) language = name;
+      if (typeof name === 'string' && name.trim()) languages.push(name.trim());
     } else if (langProp?.type === 'status' && langProp.status && typeof langProp.status === 'object') {
       const name = (langProp.status as { name?: unknown }).name;
-      if (typeof name === 'string' && name) language = name;
+      if (typeof name === 'string' && name.trim()) languages.push(name.trim());
     } else if (langProp?.type === 'rich_text') {
       const text = readPlainTextArray(langProp.rich_text);
-      if (text) language = text;
-    } else if (langProp?.type === 'multi_select' && Array.isArray(langProp.multi_select)) {
-      const first = langProp.multi_select[0];
-      if (first && typeof first === 'object' && typeof (first as { name?: unknown }).name === 'string') {
-        language = (first as { name: string }).name;
-      }
+      if (text) languages.push(text);
     }
   }
 
@@ -205,7 +207,7 @@ function extractPageMeta(
     lastEditedTime,
     updatedAt: updatedAt ?? lastEditedTime,
     tags,
-    language,
+    languages,
     category,
     summary,
     coverUrl,

@@ -15,6 +15,7 @@ function makePage(overrides: Partial<NotionPageMeta> = {}): NotionPageMeta {
     publishedAt: '2026-12-20',
     lastEditedTime: '2026-12-20T10:00:00.000Z',
     tags: ['Astro', 'Notion'],
+    languages: ['中文'],
     category: 'Tech',
     summary: 'Intro post',
     coverUrl:
@@ -38,12 +39,12 @@ describe('diff engine', () => {
     expect(computeMetaHash(a)).toBe(computeMetaHash(b));
   });
 
-  it('changes metaHash when language or updatedAt changes', () => {
-    const zh = makePage({ language: 'zh-CN', updatedAt: '2026-12-20T10:00:00.000Z' });
-    const en = makePage({ language: 'en', updatedAt: '2026-12-20T10:00:00.000Z' });
-    const edited = makePage({ language: 'zh-CN', updatedAt: '2026-12-21T10:00:00.000Z' });
+  it('changes metaHash when languages or updatedAt changes', () => {
+    const zh = makePage({ languages: ['中文'], updatedAt: '2026-12-20T10:00:00.000Z' });
+    const bilingual = makePage({ languages: ['中文', 'English'], updatedAt: '2026-12-20T10:00:00.000Z' });
+    const edited = makePage({ languages: ['中文'], updatedAt: '2026-12-21T10:00:00.000Z' });
 
-    expect(computeMetaHash(zh)).not.toBe(computeMetaHash(en));
+    expect(computeMetaHash(zh)).not.toBe(computeMetaHash(bilingual));
     expect(computeMetaHash(zh)).not.toBe(computeMetaHash(edited));
   });
 

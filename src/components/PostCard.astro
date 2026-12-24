@@ -1,7 +1,12 @@
 ---
 import { Image } from 'astro:assets';
 import { getPrimaryTag, getTagMeta } from '../tags.config';
-import { estimateReadingMinutes, getPostSlug, type PostEntry } from '../utils/posts';
+import {
+  estimateReadingMinutes,
+  getPostLanguages,
+  getPostSlug,
+  type PostEntry,
+} from '../utils/posts';
 import { renderPostPreview } from '../utils/preview';
 import { formatDate, withBase } from '../utils/url';
 
@@ -15,6 +20,7 @@ const href = withBase(`/posts/${slug}`);
 const readingMinutes = estimateReadingMinutes(post.body);
 const hasCover = Boolean(post.data.cover || post.data.coverUrl);
 const primaryTag = getPrimaryTag(post.data.tags);
+const languages = getPostLanguages(post);
 const preview = await renderPostPreview(post.body);
 ---
 
@@ -34,12 +40,19 @@ const preview = await renderPostPreview(post.body);
         {formatDate(post.data.publishedAt)}
       </time>
       <span>·</span>
-      <span>约 {readingMinutes} 分钟</span>
+      <span>{readingMinutes} mins</span>
       {
-        post.data.language && (
+        languages.length > 0 && (
           <>
             <span>·</span>
-            <span class="lang-badge">{post.data.language}</span>
+            {languages.map((lang) => (
+              <a
+                class="lang-badge"
+                href={withBase(`/languages/${encodeURIComponent(lang)}`)}
+              >
+                {lang}
+              </a>
+            ))}
           </>
         )
       }

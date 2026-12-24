@@ -54,7 +54,7 @@ export function computeMetaHash(meta: NotionPageMeta): string {
     publishedAt: meta.publishedAt,
     updatedAt: meta.updatedAt ?? null,
     tags: [...meta.tags].sort(),
-    language: meta.language ?? null,
+    languages: [...meta.languages].sort(),
     category: meta.category ?? null,
     summary: meta.summary ?? null,
     coverUrl: meta.coverUrl ? stripVolatileQuery(meta.coverUrl) : null,

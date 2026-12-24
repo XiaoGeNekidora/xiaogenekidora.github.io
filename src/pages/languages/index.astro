@@ -1,0 +1,35 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { collectLanguages, getSortedPosts } from '../../utils/posts';
+import { withBase } from '../../utils/url';
+
+const posts = await getSortedPosts();
+const languages = collectLanguages(posts);
+---
+
+<BaseLayout title="Languages" description="Browse articles by language">
+  <div class="content-narrow">
+    <header class="page-header">
+      <h1>Languages</h1>
+      <p>{languages.length} language(s) in total</p>
+    </header>
+
+    {
+      languages.length === 0 ? (
+        <p style="color: var(--text-muted);">No languages.</p>
+      ) : (
+        <div class="tag-cloud">
+          {languages.map((item) => (
+            <a
+              class="tag-cloud-item"
+              href={withBase(`/languages/${encodeURIComponent(item.language)}`)}
+            >
+              <span>{item.language}</span>
+              <span class="tag-cloud-count">{item.count}</span>
+            </a>
+          ))}
+        </div>
+      )
+    }
+  </div>
+</BaseLayout>

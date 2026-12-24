@@ -1,0 +1,36 @@
+---
+import { withBase } from '../utils/url';
+
+interface Props {
+  languages: Array<{ language: string; count: number }>;
+}
+
+const { languages } = Astro.props;
+---
+
+<section class="sidebar-card" aria-label="Filter by language">
+  <div class="sidebar-card-header">
+    <h2 class="sidebar-card-title">Languages</h2>
+    <a class="sidebar-card-more" href={withBase('/languages')}>All →</a>
+  </div>
+
+  {
+    languages.length === 0 ? (
+      <p class="sidebar-empty">No languages yet.</p>
+    ) : (
+      <ul class="lang-filter-list">
+        {languages.map((item) => (
+          <li>
+            <a
+              class="lang-filter-row"
+              href={withBase(`/languages/${encodeURIComponent(item.language)}`)}
+            >
+              <span class="lang-filter-name">{item.language}</span>
+              <span class="lang-filter-count">{item.count}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    )
+  }
+</section>

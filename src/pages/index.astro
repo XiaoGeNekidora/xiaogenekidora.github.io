@@ -1,34 +1,47 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PostCard from '../components/PostCard.astro';
+import FunFactBox from '../components/FunFactBox.astro';
+import TagStatsCard from '../components/TagStatsCard.astro';
+import LanguageFilterCard from '../components/LanguageFilterCard.astro';
 import { SITE } from '../site.config';
-import { getSortedPosts } from '../utils/posts';
+import { collectLanguages, collectTags, getSortedPosts } from '../utils/posts';
 
 const posts = await getSortedPosts();
+const tags = collectTags(posts);
+const languages = collectLanguages(posts);
 ---
 
 <BaseLayout>
-  <div class="content-narrow">
-    <section class="hero">
-      <h1>{SITE.title}</h1>
-      <p>3rd Generation</p>
-    </section>
+  <div class="home-shell">
+    <div class="home-main">
+      <section class="hero">
+        <h1>{SITE.title}</h1>
+        <p>3rd Generation</p>
+      </section>
 
-    <section>
-      <h2 class="section-heading">Latest Posts</h2>
-      {
-        posts.length === 0 ? (
-          <p style="color: var(--text-muted);">
-            No Articles.
-          </p>
-        ) : (
-          <div class="post-list">
-            {posts.map((post) => (
-              <PostCard post={post} />
-            ))}
-          </div>
-        )
-      }
-    </section>
+      <section>
+        <h2 class="section-heading">Latest Posts</h2>
+        {
+          posts.length === 0 ? (
+            <p style="color: var(--text-muted);">
+              No Articles.
+            </p>
+          ) : (
+            <div class="post-list">
+              {posts.map((post) => (
+                <PostCard post={post} />
+              ))}
+            </div>
+          )
+        }
+      </section>
+    </div>
+
+    <aside class="home-sidebar" aria-label="Sidebar">
+      <FunFactBox />
+      <TagStatsCard tags={tags} />
+      <LanguageFilterCard languages={languages} />
+    </aside>
   </div>
 </BaseLayout>

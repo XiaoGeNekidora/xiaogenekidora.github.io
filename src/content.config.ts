@@ -11,6 +11,7 @@ const posts = defineCollection({
       publishedAt: z.coerce.date(),
       updatedAt: z.coerce.date().optional(),
       tags: z.array(z.string()).default([]),
+      languages: z.array(z.string()).default([]),
       language: z.string().optional(),
       category: z.string().optional(),
       summary: z.string().optional(),

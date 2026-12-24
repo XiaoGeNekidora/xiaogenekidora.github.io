@@ -3,7 +3,8 @@ title: "什么叫你的母语是Kotlin？"
 slug: "kotlin-native"
 publishedAt: "2026-05-05T03:28:00.000Z"
 updatedAt: "2026-12-24T04:42:00.000Z"
-language: "中文"
+languages:
+  - "中文"
 tags:
   - "Kotlin"
   - "Linguistic"

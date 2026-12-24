@@ -1,0 +1,50 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PostCard from '../../components/PostCard.astro';
+import {
+  collectLanguages,
+  getPostLanguages,
+  getSortedPosts,
+  type PostEntry,
+} from '../../utils/posts';
+import { withBase } from '../../utils/url';
+
+export async function getStaticPaths() {
+  const posts = await getSortedPosts();
+  const languages = collectLanguages(posts);
+  return languages.map(({ language }) => ({
+    params: { language },
+    props: {
+      language,
+      posts: posts.filter((post) => getPostLanguages(post).includes(language)),
+    },
+  }));
+}
+
+interface Props {
+  language: string;
+  posts: PostEntry[];
+}
+
+const { language, posts } = Astro.props;
+---
+
+<BaseLayout
+  title={`Language: ${language}`}
+  description={`Articles written in ${language}`}
+>
+  <div class="content-narrow">
+    <header class="page-header">
+      <h1>{language}</h1>
+      <p>
+        {posts.length} articles · <a href={withBase('/languages')} style="color: var(--accent);">Check all languages</a> · <a href={withBase('/')} style="color: var(--accent);">Back to home</a>
+      </p>
+    </header>
+
+    <div class="post-list">
+      {posts.map((post) => (
+        <PostCard post={post} />
+      ))}
+    </div>
+  </div>
+</BaseLayout>
