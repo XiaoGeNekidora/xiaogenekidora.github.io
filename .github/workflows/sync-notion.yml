@@ -1,0 +1,128 @@
+name: Sync Notion & Deploy Blog
+
+on:
+  workflow_dispatch:
+    inputs:
+      sync_mode:
+        description: '同步模式：incremental(默认增量) / full(全量重建)'
+        type: choice
+        default: incremental
+        options:
+          - incremental
+          - full
+      page_id:
+        description: '（可选）仅同步指定单篇 Notion Page ID，0 次全库扫描'
+        type: string
+        required: false
+      force_deploy:
+        description: '即使无文章变更也强制重新构建部署'
+        type: boolean
+        default: false
+  repository_dispatch:
+    types: [notion-sync]
+
+concurrency:
+  group: notion-sync-and-deploy
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+jobs:
+  sync:
+    name: Incremental Sync from Notion
+    runs-on: ubuntu-latest
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Run Notion incremental sync
+        env:
+          NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+          NOTION_DATA_SOURCE_ID: ${{ secrets.NOTION_DATA_SOURCE_ID }}
+          NOTION_DATABASE_ID: ${{ secrets.NOTION_DATABASE_ID }}
+        run: |
+          MODE="${{ inputs.sync_mode || github.event.client_payload.sync_mode || 'incremental' }}"
+          PAGE_ID="${{ inputs.page_id || github.event.client_payload.page_id || '' }}"
+          if [ -n "$PAGE_ID" ]; then
+            npm run sync -- --mode="$MODE" --page-id="$PAGE_ID"
+          else
+            npm run sync -- --mode="$MODE"
+          fi
+
+      - name: Commit & push changes if any
+        id: commit
+        run: |
+          if [ -n "$(git status --porcelain -- src/content/posts src/assets/posts .notion-sync-manifest.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -- src/content/posts src/assets/posts .notion-sync-manifest.json
+            git commit -m "chore(blog): incremental sync from Notion [skip ci]"
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "No Notion content changes detected. Skipping build & deploy."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          fi
+
+  build:
+    name: Build Astro Site
+    needs: sync
+    if: ${{ needs.sync.outputs.changed == 'true' || inputs.force_deploy == true }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout latest repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Setup GitHub Pages
+        id: pages
+        uses: actions/configure-pages@v5
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build static site
+        env:
+          SITE_URL: ${{ steps.pages.outputs.origin }}
+          BASE_PATH: ${{ steps.pages.outputs.base_path }}
+        run: npm run build
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./dist
+
+  deploy:
+    name: Deploy to GitHub Pages
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
