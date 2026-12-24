@@ -1,0 +1,19 @@
+{
+  "notionVersion": "2026-12-01",
+  "publishedStatus": "Published",
+  "properties": {
+    "title": "title",
+    "slug": "Slug",
+    "status": "Status",
+    "publishedAt": "CreatedAt",
+    "lastEditedAt": "LastEdit",
+    "tags": "Tag",
+    "language": "Language"
+  },
+  "image": {
+    "maxWidth": 1280,
+    "webpQuality": 75,
+    "downloadExternalImages": true
+  },
+  "concurrency": 2
+}
