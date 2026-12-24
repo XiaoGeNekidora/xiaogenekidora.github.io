@@ -72,7 +72,10 @@ const preview = await renderPostPreview(post.body);
 
     {
       preview.html ? (
-        <div class:list={['post-card-preview', { 'is-truncated': preview.truncated }]}>
+        <div
+          class:list={['post-card-preview', { 'is-truncated': preview.truncated }]}
+          data-truncated={preview.truncated ? 'true' : 'false'}
+        >
           <div class="post-card-preview-body" set:html={preview.html} />
           <div class="post-card-readmore-wrap">
             <a
@@ -132,3 +135,31 @@ const preview = await renderPostPreview(post.body);
     )
   }
 </article>
+
+<script>
+  function syncPreviewMasks() {
+    const previews = document.querySelectorAll<HTMLElement>('.post-card-preview');
+    for (const preview of previews) {
+      if (preview.dataset.truncated === 'true') {
+        preview.classList.add('is-truncated');
+        continue;
+      }
+      const body = preview.querySelector<HTMLElement>('.post-card-preview-body');
+      if (!body) continue;
+      // Remove first so padding-bottom on .is-truncated doesn't feed back into scrollHeight on resize.
+      preview.classList.remove('is-truncated');
+      if (body.scrollHeight > body.clientHeight + 2) {
+        preview.classList.add('is-truncated');
+      }
+    }
+  }
+
+  syncPreviewMasks();
+  document.fonts?.ready.then(syncPreviewMasks);
+
+  let resizeRaf = 0;
+  window.addEventListener('resize', () => {
+    if (resizeRaf) cancelAnimationFrame(resizeRaf);
+    resizeRaf = requestAnimationFrame(syncPreviewMasks);
+  });
+</script>

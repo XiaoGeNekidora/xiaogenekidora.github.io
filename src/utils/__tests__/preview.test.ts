@@ -90,4 +90,22 @@ describe('post preview extractor & renderer', () => {
     expect(rendered.html).toContain('class="katex"');
     expect(rendered.html).toContain('<blockquote>');
   });
+
+  it('marks visually tall CJK posts as truncated even below maxChars/maxBlocks', () => {
+    const tallCjkBody = Array.from(
+      { length: 8 },
+      () =>
+        '这是一段包含较多汉字的中文段落，用于模拟在固定宽度卡片中会自动换行成两到三行的真实文章内容。',
+    ).join('\n\n');
+    const tallRes = extractPreviewMarkdown(tallCjkBody);
+    expect(tallRes.truncated).toBe(true);
+
+    const shortCjkBody = [
+      '第一段很短的中文简介。',
+      '',
+      '第二段也只有一句话。',
+    ].join('\n');
+    const shortRes = extractPreviewMarkdown(shortCjkBody);
+    expect(shortRes.truncated).toBe(false);
+  });
 });

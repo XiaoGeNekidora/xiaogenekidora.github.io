@@ -20,6 +20,33 @@ export interface RenderedPreview {
 const DEFAULT_MAX_CHARS = 2000;
 const DEFAULT_MAX_BLOCKS = 12;
 const MAX_CODE_BLOCK_LINES = 10;
+const VISUAL_LINE_UNITS = 72;
+const MAX_VISUAL_LINES = 16;
+
+function estimateVisualLines(blocks: string[]): number {
+  let total = 0;
+  for (let i = 0; i < blocks.length; i += 1) {
+    const block = blocks[i];
+    if (i > 0) {
+      total += isHeadingBlock(block) ? 1.2 : 0.6;
+    }
+    const stripped = block
+      .replace(/```[^\n]*\n?|\n?```/g, '')
+      .replace(/!\[[^\]]*\]\([^)]*\)/g, '')
+      .replace(/\[([^\]]+)\]\([^)]*\)/g, '$1')
+      .replace(/<[^>]+>/g, '');
+    for (const rawLine of stripped.split('\n')) {
+      const line = rawLine.trim();
+      if (!line) continue;
+      let units = 0;
+      for (const ch of line) {
+        units += /[\u3000-\u9fff\uf900-\ufaff\uff00-\uffef]/.test(ch) ? 2 : 1;
+      }
+      total += Math.max(1, Math.ceil(units / VISUAL_LINE_UNITS));
+    }
+  }
+  return total;
+}
 
 const SKIP_BLOCK_OPENERS: Array<{ tag: string; pattern: RegExp }> = [
   { tag: 'figure', pattern: /^<figure\b/i },
@@ -232,6 +259,12 @@ export function extractPreviewMarkdown(
   // Drop trailing orphan headings so previews never end awkwardly on a bare title.
   while (blocks.length > 1 && isHeadingBlock(blocks[blocks.length - 1])) {
     blocks.pop();
+    truncated = true;
+  }
+
+  // Flag visually tall previews (e.g. CJK-heavy posts under maxChars/maxBlocks)
+  // so SSR renders the fade mask + floating pill instead of hard-clipping at max-height.
+  if (!truncated && estimateVisualLines(blocks) > MAX_VISUAL_LINES) {
     truncated = true;
   }
 
