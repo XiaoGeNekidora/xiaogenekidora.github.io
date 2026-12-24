@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Minimalist syntax tree / branching nodes + quote motif -->
+  <path d="M128 52 L72 124 M128 52 L184 124 M72 124 L44 196 M72 124 L100 196 M184 124 L156 196 M184 124 L212 196" stroke-width="11"/>
+  <circle cx="128" cy="48" r="16" fill="#000" stroke="none"/>
+  <circle cx="72" cy="124" r="13" fill="#000" stroke="none"/>
+  <circle cx="184" cy="124" r="13" fill="#000" stroke="none"/>
+  <circle cx="44" cy="196" r="10" fill="#000" stroke="none"/>
+  <circle cx="100" cy="196" r="10" fill="#000" stroke="none"/>
+  <circle cx="156" cy="196" r="10" fill="#000" stroke="none"/>
+  <circle cx="212" cy="196" r="10" fill="#000" stroke="none"/>
+  <path d="M118 118h20M128 108v20" stroke-width="7" opacity="0.5"/>
+</svg>

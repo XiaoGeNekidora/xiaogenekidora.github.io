@@ -11,6 +11,7 @@
     "sync": "tsx scripts/notion-sync/index.ts",
     "sync:dry": "tsx scripts/notion-sync/index.ts --dry-run",
     "sync:full": "tsx scripts/notion-sync/index.ts --mode=full",
+    "tag:mask": "tsx scripts/make-tag-mask.ts",
     "test": "vitest run"
   },
   "dependencies": {

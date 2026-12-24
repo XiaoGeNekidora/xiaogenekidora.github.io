@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PostCard from '../../components/PostCard.astro';
+import { getTagMeta, getTagPatternUrl } from '../../tags.config';
 import { collectTags, getSortedPosts, type PostEntry } from '../../utils/posts';
 import { withBase } from '../../utils/url';
 
@@ -22,12 +23,21 @@ interface Props {
 }
 
 const { tag, posts } = Astro.props;
+const tagMeta = getTagMeta(tag);
+const patternUrl = getTagPatternUrl(tag);
 ---
 
-<BaseLayout title={`Tag: ${tag}`} description={`Articles with tag #${tag}`}>
+<BaseLayout
+  title={`Tag: ${tag}`}
+  description={`Articles with tag #${tag}`}
+  watermark={patternUrl ? { color: tagMeta.color, patternUrl } : undefined}
+>
   <div class="content-narrow">
     <header class="page-header">
-      <h1>#{tag}</h1>
+      <h1 class="tag-page-title" style={`--tag-color: ${tagMeta.color}`}>
+        <span class="tag-heading-dot" aria-hidden="true"></span>
+        <span>#{tag}</span>
+      </h1>
       <p>
          {posts.length} articles · <a href={withBase('/tags')} style="color: var(--accent);">Check all tags</a>
       </p>

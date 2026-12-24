@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="#000">
+  <!-- Minimalist geometric ribbon / chevron crystal motif -->
+  <path d="M40 36h176l-88 92 88 92H40V36zm24 24v136h95l-72-72 72-64H64z"/>
+  <path d="M96 128l68-68h22l-79 79-11-11z" opacity="0.55"/>
+</svg>

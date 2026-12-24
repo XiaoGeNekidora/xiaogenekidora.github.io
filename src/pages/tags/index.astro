@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getTagMeta } from '../../tags.config';
 import { collectTags, getSortedPosts } from '../../utils/posts';
 import { withBase } from '../../utils/url';
 
@@ -22,8 +23,10 @@ const tags = collectTags(posts);
           {tags.map((item) => (
             <a
               class="tag-cloud-item"
+              style={`--tag-color: ${getTagMeta(item.tag).color}`}
               href={withBase(`/tags/${encodeURIComponent(item.tag)}`)}
             >
+              <span class="tag-dot" aria-hidden="true"></span>
               <span>#{item.tag}</span>
               <span class="tag-cloud-count">{item.count}</span>
             </a>

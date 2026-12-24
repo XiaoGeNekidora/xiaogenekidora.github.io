@@ -10,9 +10,13 @@ import { withBase } from '../utils/url';
 interface Props {
   title?: string;
   description?: string;
+  watermark?: {
+    color: string;
+    patternUrl: string;
+  };
 }
 
-const { title, description = SITE.description } = Astro.props;
+const { title, description = SITE.description, watermark } = Astro.props;
 const fullTitle = title ? `${title} · ${SITE.title}` : SITE.title;
 const canonicalUrl = new URL(Astro.url.pathname, Astro.site ?? 'https://example.github.io');
 ---
@@ -50,6 +54,15 @@ const canonicalUrl = new URL(Astro.url.pathname, Astro.site ?? 'https://example.
   </head>
   <body>
     <Header />
+    {
+      watermark && (
+        <div
+          class="tag-watermark page-bg-watermark"
+          aria-hidden="true"
+          style={`--tag-color: ${watermark.color}; --tag-pattern: url('${watermark.patternUrl}')`}
+        />
+      )
+    }
     <main class="site-main">
       <div class="container">
         <slot />
