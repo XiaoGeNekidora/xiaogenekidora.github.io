@@ -1,0 +1,49 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PostCard from './PostCard.astro';
+import Pagination from './Pagination.astro';
+import { SITE } from '../site.config';
+import { paginateItems } from '../utils/pagination';
+import type { PostEntry } from '../utils/posts';
+import { withBase } from '../utils/url';
+
+interface Props {
+  language: string;
+  posts: PostEntry[];
+  currentPage: number;
+}
+
+const { language, posts, currentPage } = Astro.props;
+const { items: pagePosts, meta } = paginateItems(posts, currentPage, SITE.pageSize);
+const pageTitle =
+  meta.currentPage > 1
+    ? `Language: ${language} (Page ${meta.currentPage})`
+    : `Language: ${language}`;
+const basePath = `/languages/${encodeURIComponent(language)}`;
+---
+
+<BaseLayout
+  title={pageTitle}
+  description={`Articles written in ${language}`}
+>
+  <div class="content-narrow">
+    <header class="page-header">
+      <h1>{language}</h1>
+      <p>
+        {meta.totalItems} articles{meta.totalPages > 1 ? ` · Page ${meta.currentPage} / ${meta.totalPages}` : ''} · <a href={withBase('/languages')} style="color: var(--accent);">Check all languages</a> · <a href={withBase('/')} style="color: var(--accent);">Back to home</a>
+      </p>
+    </header>
+
+    <div class="post-list">
+      {pagePosts.map((post) => (
+        <PostCard post={post} />
+      ))}
+    </div>
+
+    <Pagination
+      currentPage={meta.currentPage}
+      totalPages={meta.totalPages}
+      basePath={basePath}
+    />
+  </div>
+</BaseLayout>

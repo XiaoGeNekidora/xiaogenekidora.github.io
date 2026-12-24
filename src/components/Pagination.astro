@@ -1,0 +1,75 @@
+---
+import { buildPageHref, getPaginationWindow } from '../utils/pagination';
+import { withBase } from '../utils/url';
+
+interface Props {
+  currentPage: number;
+  totalPages: number;
+  basePath: string;
+}
+
+const { currentPage, totalPages, basePath } = Astro.props;
+const windowItems = getPaginationWindow(currentPage, totalPages);
+const hasPrev = currentPage > 1;
+const hasNext = currentPage < totalPages;
+---
+
+{
+  totalPages > 1 && (
+    <nav class="pagination" aria-label="Pagination">
+      {hasPrev ? (
+        <a
+          class="pagination-btn"
+          href={withBase(buildPageHref(basePath, currentPage - 1))}
+          rel="prev"
+        >
+          <span aria-hidden="true">←</span>
+          <span>Prev</span>
+        </a>
+      ) : (
+        <span class="pagination-btn is-disabled" aria-disabled="true">
+          <span aria-hidden="true">←</span>
+          <span>Prev</span>
+        </span>
+      )}
+
+      <div class="pagination-pages">
+        {windowItems.map((item) =>
+          item === 'ellipsis' ? (
+            <span class="pagination-ellipsis" aria-hidden="true">
+              …
+            </span>
+          ) : item === currentPage ? (
+            <span class="pagination-page is-current" aria-current="page">
+              {item}
+            </span>
+          ) : (
+            <a
+              class="pagination-page"
+              href={withBase(buildPageHref(basePath, item))}
+              aria-label={`Page ${item}`}
+            >
+              {item}
+            </a>
+          ),
+        )}
+      </div>
+
+      {hasNext ? (
+        <a
+          class="pagination-btn"
+          href={withBase(buildPageHref(basePath, currentPage + 1))}
+          rel="next"
+        >
+          <span>Next</span>
+          <span aria-hidden="true">→</span>
+        </a>
+      ) : (
+        <span class="pagination-btn is-disabled" aria-disabled="true">
+          <span>Next</span>
+          <span aria-hidden="true">→</span>
+        </span>
+      )}
+    </nav>
+  )
+}

@@ -1,0 +1,28 @@
+---
+import HomeFeed from '../../components/HomeFeed.astro';
+import { SITE } from '../../site.config';
+import { getSortedPosts, type PostEntry } from '../../utils/posts';
+
+export async function getStaticPaths() {
+  const posts = await getSortedPosts();
+  const totalPages = Math.max(1, Math.ceil(posts.length / SITE.pageSize));
+  if (totalPages <= 1) return [];
+
+  return Array.from({ length: totalPages - 1 }, (_, i) => {
+    const currentPage = i + 2;
+    return {
+      params: { page: String(currentPage) },
+      props: { posts, currentPage },
+    };
+  });
+}
+
+interface Props {
+  posts: PostEntry[];
+  currentPage: number;
+}
+
+const { posts, currentPage } = Astro.props;
+---
+
+<HomeFeed posts={posts} currentPage={currentPage} />

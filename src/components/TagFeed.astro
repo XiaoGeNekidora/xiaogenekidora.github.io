@@ -1,0 +1,53 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PostCard from './PostCard.astro';
+import Pagination from './Pagination.astro';
+import { SITE } from '../site.config';
+import { getTagMeta, getTagPatternUrl } from '../tags.config';
+import { paginateItems } from '../utils/pagination';
+import type { PostEntry } from '../utils/posts';
+import { withBase } from '../utils/url';
+
+interface Props {
+  tag: string;
+  posts: PostEntry[];
+  currentPage: number;
+}
+
+const { tag, posts, currentPage } = Astro.props;
+const tagMeta = getTagMeta(tag);
+const patternUrl = getTagPatternUrl(tag);
+const { items: pagePosts, meta } = paginateItems(posts, currentPage, SITE.pageSize);
+const pageTitle = meta.currentPage > 1 ? `Tag: ${tag} (Page ${meta.currentPage})` : `Tag: ${tag}`;
+const basePath = `/tags/${encodeURIComponent(tag)}`;
+---
+
+<BaseLayout
+  title={pageTitle}
+  description={`Articles with tag #${tag}`}
+  watermark={patternUrl ? { color: tagMeta.color, patternUrl } : undefined}
+>
+  <div class="content-narrow">
+    <header class="page-header">
+      <h1 class="tag-page-title" style={`--tag-color: ${tagMeta.color}`}>
+        <span class="tag-heading-dot" aria-hidden="true"></span>
+        <span>#{tag}</span>
+      </h1>
+      <p>
+         {meta.totalItems} articles{meta.totalPages > 1 ? ` · Page ${meta.currentPage} / ${meta.totalPages}` : ''} · <a href={withBase('/tags')} style="color: var(--accent);">Check all tags</a>
+      </p>
+    </header>
+
+    <div class="post-list">
+      {pagePosts.map((post) => (
+        <PostCard post={post} />
+      ))}
+    </div>
+
+    <Pagination
+      currentPage={meta.currentPage}
+      totalPages={meta.totalPages}
+      basePath={basePath}
+    />
+  </div>
+</BaseLayout>

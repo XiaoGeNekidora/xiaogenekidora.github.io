@@ -1,0 +1,42 @@
+---
+import LanguageFeed from '../../../../components/LanguageFeed.astro';
+import { SITE } from '../../../../site.config';
+import {
+  collectLanguages,
+  getPostLanguages,
+  getSortedPosts,
+  type PostEntry,
+} from '../../../../utils/posts';
+
+export async function getStaticPaths() {
+  const posts = await getSortedPosts();
+  const languages = collectLanguages(posts);
+  const paths: Array<{
+    params: { language: string; page: string };
+    props: { language: string; posts: PostEntry[]; currentPage: number };
+  }> = [];
+
+  for (const { language } of languages) {
+    const langPosts = posts.filter((post) => getPostLanguages(post).includes(language));
+    const totalPages = Math.max(1, Math.ceil(langPosts.length / SITE.pageSize));
+    for (let currentPage = 2; currentPage <= totalPages; currentPage += 1) {
+      paths.push({
+        params: { language, page: String(currentPage) },
+        props: { language, posts: langPosts, currentPage },
+      });
+    }
+  }
+
+  return paths;
+}
+
+interface Props {
+  language: string;
+  posts: PostEntry[];
+  currentPage: number;
+}
+
+const { language, posts, currentPage } = Astro.props;
+---
+
+<LanguageFeed language={language} posts={posts} currentPage={currentPage} />

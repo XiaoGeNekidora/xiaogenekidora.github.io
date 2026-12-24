@@ -1,0 +1,37 @@
+---
+import TagFeed from '../../../../components/TagFeed.astro';
+import { SITE } from '../../../../site.config';
+import { collectTags, getSortedPosts, type PostEntry } from '../../../../utils/posts';
+
+export async function getStaticPaths() {
+  const posts = await getSortedPosts();
+  const tags = collectTags(posts);
+  const paths: Array<{
+    params: { tag: string; page: string };
+    props: { tag: string; posts: PostEntry[]; currentPage: number };
+  }> = [];
+
+  for (const { tag } of tags) {
+    const tagPosts = posts.filter((post) => post.data.tags.includes(tag));
+    const totalPages = Math.max(1, Math.ceil(tagPosts.length / SITE.pageSize));
+    for (let currentPage = 2; currentPage <= totalPages; currentPage += 1) {
+      paths.push({
+        params: { tag, page: String(currentPage) },
+        props: { tag, posts: tagPosts, currentPage },
+      });
+    }
+  }
+
+  return paths;
+}
+
+interface Props {
+  tag: string;
+  posts: PostEntry[];
+  currentPage: number;
+}
+
+const { tag, posts, currentPage } = Astro.props;
+---
+
+<TagFeed tag={tag} posts={posts} currentPage={currentPage} />

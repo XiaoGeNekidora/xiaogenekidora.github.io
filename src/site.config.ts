@@ -9,6 +9,7 @@ export interface SiteConfig {
   description: string;
   author: string;
   lang: string;
+  pageSize: number;
   nav: NavItem[];
   social: {
     github?: string;
@@ -22,6 +23,7 @@ export const SITE: SiteConfig = {
   description: '3rd generation XGN blog that fetches from Notion',
   author: 'XGN',
   lang: 'zh-CN',
+  pageSize: 10,
   nav: [
     { label: 'Home', href: '/' },
     { label: 'Archive', href: '/archive' },

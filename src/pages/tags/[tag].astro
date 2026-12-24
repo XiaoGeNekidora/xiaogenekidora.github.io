@@ -1,9 +1,6 @@
 ---
-import BaseLayout from '../../layouts/BaseLayout.astro';
-import PostCard from '../../components/PostCard.astro';
-import { getTagMeta, getTagPatternUrl } from '../../tags.config';
+import TagFeed from '../../components/TagFeed.astro';
 import { collectTags, getSortedPosts, type PostEntry } from '../../utils/posts';
-import { withBase } from '../../utils/url';
 
 export async function getStaticPaths() {
   const posts = await getSortedPosts();
@@ -23,30 +20,6 @@ interface Props {
 }
 
 const { tag, posts } = Astro.props;
-const tagMeta = getTagMeta(tag);
-const patternUrl = getTagPatternUrl(tag);
 ---
 
-<BaseLayout
-  title={`Tag: ${tag}`}
-  description={`Articles with tag #${tag}`}
-  watermark={patternUrl ? { color: tagMeta.color, patternUrl } : undefined}
->
-  <div class="content-narrow">
-    <header class="page-header">
-      <h1 class="tag-page-title" style={`--tag-color: ${tagMeta.color}`}>
-        <span class="tag-heading-dot" aria-hidden="true"></span>
-        <span>#{tag}</span>
-      </h1>
-      <p>
-         {posts.length} articles · <a href={withBase('/tags')} style="color: var(--accent);">Check all tags</a>
-      </p>
-    </header>
-
-    <div class="post-list">
-      {posts.map((post) => (
-        <PostCard post={post} />
-      ))}
-    </div>
-  </div>
-</BaseLayout>
+<TagFeed tag={tag} posts={posts} currentPage={1} />

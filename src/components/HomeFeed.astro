@@ -1,0 +1,70 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PostCard from './PostCard.astro';
+import FunFactBox from './FunFactBox.astro';
+import TagStatsCard from './TagStatsCard.astro';
+import LanguageFilterCard from './LanguageFilterCard.astro';
+import Pagination from './Pagination.astro';
+import { SITE } from '../site.config';
+import { paginateItems } from '../utils/pagination';
+import { collectLanguages, collectTags, type PostEntry } from '../utils/posts';
+
+interface Props {
+  posts: PostEntry[];
+  currentPage: number;
+}
+
+const { posts, currentPage } = Astro.props;
+const tags = collectTags(posts);
+const languages = collectLanguages(posts);
+const { items: pagePosts, meta } = paginateItems(posts, currentPage, SITE.pageSize);
+const pageTitle = meta.currentPage > 1 ? `Page ${meta.currentPage}` : undefined;
+---
+
+<BaseLayout title={pageTitle}>
+  <div class="home-shell">
+    <div class="home-main">
+      <section class="hero">
+        <h1>{SITE.title}</h1>
+        <p>3rd Generation</p>
+      </section>
+
+      <section>
+        <div class="section-heading-row">
+          <h2 class="section-heading">Latest Posts</h2>
+          {
+            meta.totalPages > 1 && meta.currentPage > 1 && (
+              <span class="section-page-meta">
+                Page {meta.currentPage} / {meta.totalPages}
+              </span>
+            )
+          }
+        </div>
+        {
+          pagePosts.length === 0 ? (
+            <p style="color: var(--text-muted);">
+              No Articles.
+            </p>
+          ) : (
+            <div class="post-list">
+              {pagePosts.map((post) => (
+                <PostCard post={post} />
+              ))}
+            </div>
+          )
+        }
+        <Pagination
+          currentPage={meta.currentPage}
+          totalPages={meta.totalPages}
+          basePath="/"
+        />
+      </section>
+    </div>
+
+    <aside class="home-sidebar" aria-label="Sidebar">
+      <FunFactBox />
+      <TagStatsCard tags={tags} />
+      <LanguageFilterCard languages={languages} />
+    </aside>
+  </div>
+</BaseLayout>
