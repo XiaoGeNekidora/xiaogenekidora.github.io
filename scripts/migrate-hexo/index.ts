@@ -42,7 +42,7 @@ export interface MigrateReport {
   totalNotionRequests: number;
 }
 
-interface DataSourceSchemaInfo {
+export interface DataSourceSchemaInfo {
   titlePropName: string;
   statusPropType: 'status' | 'select';
   languagePropType: 'multi_select' | 'select' | 'rich_text' | null;
@@ -51,7 +51,7 @@ interface DataSourceSchemaInfo {
 }
 
 const DEFAULT_API_BASE = 'https://api.notion.com';
-const RETRYABLE_STATUSES = new Set([429, 500, 502, 503, 504]);
+const RETRYABLE_STATUSES = new Set([409, 429, 500, 502, 503, 504]);
 
 const defaultLogger = {
   info: (msg: string) => console.log(`[migrate-hexo] ${msg}`),
@@ -59,7 +59,7 @@ const defaultLogger = {
   error: (msg: string) => console.error(`[migrate-hexo] ERROR: ${msg}`),
 };
 
-async function loadDotEnv(rootDir: string): Promise<void> {
+export async function loadDotEnv(rootDir: string): Promise<void> {
   const envPath = path.join(rootDir, '.env');
   let raw: string;
   try {
@@ -86,7 +86,7 @@ async function loadDotEnv(rootDir: string): Promise<void> {
   }
 }
 
-class NotionHttpError extends Error {
+export class NotionHttpError extends Error {
   readonly status: number;
   readonly body: string;
 
@@ -98,7 +98,7 @@ class NotionHttpError extends Error {
   }
 }
 
-async function notionRequestJson<T>(
+export async function notionRequestJson<T>(
   method: 'GET' | 'POST' | 'PATCH' | 'DELETE',
   url: string,
   token: string,
@@ -227,7 +227,7 @@ interface NotionBlockListResponse {
   next_cursor?: string | null;
 }
 
-async function bindPendingImagesOnPage(params: {
+export async function bindPendingImagesOnPage(params: {
   pageId: string;
   pending: Map<string, PendingImageAttachment>;
   apiBase: string;
@@ -337,7 +337,7 @@ async function bindPendingImagesOnPage(params: {
   return { bound, failed };
 }
 
-function inspectSchema(
+export function inspectSchema(
   properties: Record<string, { type?: string }>,
   config: SyncConfig,
 ): DataSourceSchemaInfo {
@@ -406,7 +406,7 @@ async function scanHexoPosts(sourceDir: string): Promise<ParsedHexoPost[]> {
   return results;
 }
 
-async function prepareMarkdownWithUploads(params: {
+export async function prepareMarkdownWithUploads(params: {
   markdown: string;
   uploadImages: boolean;
   rateLimiter: RateLimiter;
@@ -419,6 +419,7 @@ async function prepareMarkdownWithUploads(params: {
   logPrefix: string;
   slug: string;
   report: MigrateReport;
+  urlFallbacks?: (url: string) => string[];
 }): Promise<{
   markdown: string;
   pending: Map<string, PendingImageAttachment>;
@@ -451,7 +452,7 @@ async function prepareMarkdownWithUploads(params: {
       out += segments[i].slice(lastEnd, start);
       lastEnd = start + full.length;
 
-      const uploadRes = await uploadExternalImageToNotion({
+      let uploadRes = await uploadExternalImageToNotion({
         url: imgUrl,
         rateLimiter: params.rateLimiter,
         notionToken: params.notionToken,
@@ -460,6 +461,28 @@ async function prepareMarkdownWithUploads(params: {
         fetchImpl: params.fetchImpl,
         sleepImpl: params.sleepImpl,
       });
+
+      if (!uploadRes.ok && params.urlFallbacks) {
+        const candidates = params.urlFallbacks(imgUrl);
+        for (const fallbackUrl of candidates) {
+          const retryRes = await uploadExternalImageToNotion({
+            url: fallbackUrl,
+            rateLimiter: params.rateLimiter,
+            notionToken: params.notionToken,
+            notionVersion: params.notionVersion,
+            apiBaseUrl: params.apiBase,
+            fetchImpl: params.fetchImpl,
+            sleepImpl: params.sleepImpl,
+          });
+          if (retryRes.ok) {
+            params.logger.info(
+              `${params.logPrefix} ${params.slug}: image recovered via fallback URL ${fallbackUrl}`,
+            );
+            uploadRes = retryRes;
+            break;
+          }
+        }
+      }
 
       if (uploadRes.ok) {
         // Pure alphanumeric marker has zero Markdown formatting syntax so Notion keeps it verbatim.
@@ -480,7 +503,7 @@ async function prepareMarkdownWithUploads(params: {
           url: imgUrl,
           reason: uploadRes.reason,
         });
-        out += full;
+        out += `\n\n${full}\n\n`;
       }
     }
 
@@ -495,8 +518,8 @@ async function prepareMarkdownWithUploads(params: {
   };
 }
 
-function buildNotionProperties(
-  post: ParsedHexoPost,
+export function buildNotionProperties(
+  post: Pick<ParsedHexoPost, 'title' | 'slug' | 'customTime' | 'languages'>,
   schema: DataSourceSchemaInfo,
   config: SyncConfig,
 ): Record<string, unknown> {

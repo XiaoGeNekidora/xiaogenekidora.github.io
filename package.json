@@ -13,6 +13,7 @@
     "sync:full": "tsx scripts/notion-sync/index.ts --mode=full",
     "tag:mask": "tsx scripts/make-tag-mask.ts",
     "migrate:hexo": "tsx scripts/migrate-hexo/index.ts",
+    "migrate:wp": "tsx scripts/migrate-wp/index.ts",
     "test": "vitest run"
   },
   "dependencies": {

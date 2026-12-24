@@ -21,7 +21,7 @@ export interface UploadExternalImageOptions {
 
 const DEFAULT_API_BASE = 'https://api.notion.com';
 const DEFAULT_MAX_BYTES = Math.floor(4.6 * 1024 * 1024);
-const RETRYABLE_STATUSES = new Set([429, 500, 502, 503, 504]);
+const RETRYABLE_STATUSES = new Set([409, 429, 500, 502, 503, 504]);
 
 function safeEncodeUrl(rawUrl: string): string {
   try {
