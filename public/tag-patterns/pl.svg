@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Minimalist Lambda framed by balanced curly braces -->
+  <path d="M68 58 C48 58 48 78 48 102 C48 116 42 128 30 128 C42 128 48 140 48 154 C48 178 48 198 68 198" stroke-width="11"/>
+  <path d="M188 58 C208 58 208 78 208 102 C208 116 214 128 226 128 C214 128 208 140 208 154 C208 178 208 198 188 198" stroke-width="11"/>
+  <path d="M92 78 C108 78 116 90 126 116 L160 186" stroke-width="13"/>
+  <path d="M126 118 L92 186" stroke-width="13"/>
+  <circle cx="164" cy="186" r="6" fill="#000" stroke="none"/>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Minimalist sleek rocket + launch sparkles -->
+  <g transform="rotate(-45 128 128)">
+    <path d="M128 36 C160 66 168 112 162 158 L94 158 C88 112 96 66 128 36 Z" stroke-width="11"/>
+    <circle cx="128" cy="96" r="14" stroke-width="10"/>
+    <path d="M94 128 L66 156 L92 162" stroke-width="10"/>
+    <path d="M162 128 L190 156 L164 162" stroke-width="10"/>
+    <path d="M110 174 L128 210 L146 174" stroke-width="10"/>
+  </g>
+  <path d="M62 66 L66 52 L70 66 L84 70 L70 74 L66 88 L62 74 L48 70 Z" fill="#000" stroke="none"/>
+  <circle cx="194" cy="186" r="7" fill="#000" stroke="none"/>
+  <circle cx="176" cy="208" r="4.5" fill="#000" stroke="none"/>
+</svg>

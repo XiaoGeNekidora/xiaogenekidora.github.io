@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Whimsical OC emblem: diamond crest + miniature crown + sparkle stars -->
+  <path d="M128 86 L180 144 L128 214 L76 144 Z" stroke-width="11"/>
+  <path d="M98 144 L128 112 L158 144 L128 184 Z" stroke-width="7" opacity="0.55"/>
+  <!-- Miniature floating crown -->
+  <path d="M94 68 L98 42 L116 56 L128 36 L140 56 L158 42 L162 68 Z" stroke-width="9"/>
+  <!-- Sparkle stars -->
+  <path d="M54 96 L58 84 L62 96 L74 100 L62 104 L58 116 L54 104 L42 100 Z" fill="#000" stroke="none"/>
+  <path d="M198 118 L201 108 L204 118 L214 121 L204 124 L201 134 L198 124 L188 121 Z" fill="#000" stroke="none"/>
+  <circle cx="192" cy="182" r="6" fill="#000" stroke="none"/>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Minimalist Erlenmeyer lab flask with liquid line and rising bubbles -->
+  <line x1="90" y1="42" x2="166" y2="42" stroke-width="11"/>
+  <path d="M104 42 L104 102 L48 190 C40 202 48 214 62 214 L194 214 C208 214 216 202 208 190 L152 102 L152 42" stroke-width="11"/>
+  <path d="M74 156 C96 146 116 164 138 156 C158 148 172 154 182 158" stroke-width="9"/>
+  <circle cx="110" cy="184" r="9" fill="#000" stroke="none"/>
+  <circle cx="146" cy="190" r="6" fill="#000" stroke="none"/>
+  <circle cx="132" cy="126" r="6" fill="#000" stroke="none" opacity="0.65"/>
+  <circle cx="120" cy="84" r="5" fill="#000" stroke="none" opacity="0.5"/>
+</svg>

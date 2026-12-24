@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Minimalist academic mortarboard cap + open book notes -->
+  <path d="M36 96 L128 54 L220 96 L128 138 Z" stroke-width="11"/>
+  <path d="M72 114 L72 146 C72 162 184 162 184 146 L184 114" stroke-width="10"/>
+  <path d="M214 100 L214 152" stroke-width="8"/>
+  <circle cx="214" cy="160" r="7" fill="#000" stroke="none"/>
+  <path d="M56 196 C82 186 106 188 128 202 C150 188 174 186 200 196" stroke-width="10"/>
+  <path d="M128 202 L128 180" stroke-width="8" opacity="0.5"/>
+</svg>
