@@ -5,7 +5,8 @@ publishedAt: "2019-04-10T22:23:00.000+08:00"
 updatedAt: "2019-04-10T22:23:00.000+08:00"
 languages:
   - "English"
-tags: []
+tags:
+  - "For the fun!"
 notionId: "440000f0-b096-81a5-aaf7-e37aeeea6ed2"
 ---
 
@@ -24,7 +25,7 @@ Hi, I am ZJS! Your lovely♂friend\~ I am from TengFei country. A country far to
 
 - Flag:
 
-![flag of tengfei](../../assets/posts/the-story-of-tengfei-ep-1/a75b3254b8cd.webp)
+![flag of tengfei](https://tva2.sinaimg.cn/crop.1.2.178.178.50/005PqpP1gw1eljcniwegnj30510513yj.jpg)
 
 ## Song
 

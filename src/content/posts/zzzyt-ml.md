@@ -7,6 +7,7 @@ languages:
   - "中文"
 tags:
   - "Develop"
+  - "For the fun!"
 notionId: "440000f0-b096-81df-8ac5-d53cc0dc0da3"
 ---
 

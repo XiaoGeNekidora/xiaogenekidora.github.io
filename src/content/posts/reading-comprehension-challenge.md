@@ -7,7 +7,8 @@ languages:
   - "中文"
   - "English"
   - "日本語"
-tags: []
+tags:
+  - "For the fun!"
 notionId: "440000f0-b096-81c7-b8f8-e7bef7bbc6dc"
 ---
 

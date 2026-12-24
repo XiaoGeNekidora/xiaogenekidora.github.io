@@ -7,6 +7,7 @@ languages:
   - "English"
 tags:
   - "PL"
+  - "For the fun!"
 notionId: "440000f0-b096-8127-bfd0-e2d0bac63e68"
 ---
 

@@ -5,7 +5,8 @@ publishedAt: "2022-03-07T20:14:00.000+08:00"
 updatedAt: "2022-03-07T20:14:00.000+08:00"
 languages:
   - "中文"
-tags: []
+tags:
+  - "For the fun!"
 notionId: "440000f0-b096-81e5-bdda-d42b915dd277"
 ---
 

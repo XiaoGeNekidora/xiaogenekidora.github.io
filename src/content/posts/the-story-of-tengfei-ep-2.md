@@ -5,7 +5,8 @@ publishedAt: "2019-04-13T10:45:00.000+08:00"
 updatedAt: "2019-04-13T10:45:00.000+08:00"
 languages:
   - "English"
-tags: []
+tags:
+  - "For the fun!"
 notionId: "440000f0-b096-8136-b42a-e11e80504ab7"
 ---
 
