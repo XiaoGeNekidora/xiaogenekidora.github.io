@@ -14,7 +14,7 @@
   "image": {
     "maxWidth": 1280,
     "webpQuality": 75,
-    "downloadExternalImages": true
+    "downloadExternalImages": false
   },
   "concurrency": 2
 }
