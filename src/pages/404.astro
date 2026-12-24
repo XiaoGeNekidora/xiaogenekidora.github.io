@@ -1,0 +1,14 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { withBase } from '../utils/url';
+---
+
+<BaseLayout title="页面未找到">
+  <div class="content-narrow" style="text-align: center; padding: 4rem 0;">
+    <h1 style="font-size: 3rem; margin: 0 0 0.5rem;">404</h1>
+    <p style="color: var(--text-muted); margin-bottom: 1.5rem;">
+      抱歉，你访问的页面不存在或已被移除。
+    </p>
+    <a class="tag-cloud-item" href={withBase('/')}>返回首页</a>
+  </div>
+</BaseLayout>

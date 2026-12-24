@@ -1,0 +1,30 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE } from '../site.config';
+---
+
+<BaseLayout title="关于" description={`关于 ${SITE.title}`}>
+  <div class="content-narrow">
+    <header class="page-header">
+      <h1>关于</h1>
+      <p>{SITE.subtitle}</p>
+    </header>
+
+    <div class="prose">
+      <p>
+        这是一个由 <strong>Notion + GitHub Actions + Astro</strong> 驱动的个人静态博客。
+        文章在 Notion 中撰写，通过增量同步脚本按需拉取变更内容与图片，最终部署到 GitHub Pages。
+      </p>
+
+      <h2>技术架构</h2>
+      <ul>
+        <li><strong>写作后台</strong>：Notion Database（仅同步 Status 为 Published 的文章）</li>
+        <li><strong>增量同步</strong>：自定义 TypeScript 脚本，基于 Manifest Diff 与 Notion 原生 Markdown API</li>
+        <li><strong>媒体管理</strong>：自动本地化 Notion 临时 S3 图片，转码为 WebP 并按稳定哈希去重</li>
+        <li><strong>静态框架</strong>：Astro Content Collections，默认零客户端 JS，支持深浅色模式、数学公式与代码高亮</li>
+      </ul>
+
+      <p>你可以在 <code>src/site.config.ts</code> 和 <code>src/pages/about.astro</code> 中自定义你的个人介绍。</p>
+    </div>
+  </div>
+</BaseLayout>

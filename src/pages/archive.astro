@@ -1,0 +1,43 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getPostSlug, getSortedPosts, groupPostsByYear } from '../utils/posts';
+import { formatDate, withBase } from '../utils/url';
+
+const posts = await getSortedPosts();
+const groups = groupPostsByYear(posts);
+---
+
+<BaseLayout title="归档" description="按年份浏览所有文章">
+  <div class="content-narrow">
+    <header class="page-header">
+      <h1>文章归档</h1>
+      <p>共 {posts.length} 篇文章</p>
+    </header>
+
+    {
+      groups.map((group) => (
+        <section class="archive-group">
+          <h2 class="archive-year">
+            <span>{group.year}</span>
+            <span class="archive-count">({group.posts.length})</span>
+          </h2>
+          <ul class="archive-list">
+            {group.posts.map((post) => (
+              <li class="archive-item">
+                <a href={withBase(`/posts/${getPostSlug(post)}`)}>
+                  {post.data.title}
+                </a>
+                <time
+                  class="archive-date"
+                  datetime={post.data.publishedAt.toISOString()}
+                >
+                  {formatDate(post.data.publishedAt)}
+                </time>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))
+    }
+  </div>
+</BaseLayout>

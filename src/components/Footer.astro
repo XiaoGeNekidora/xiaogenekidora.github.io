@@ -1,0 +1,23 @@
+---
+import { SITE } from '../site.config';
+import { withBase } from '../utils/url';
+
+const year = new Date().getFullYear();
+---
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <span>© {year} {SITE.author} · Powered by Notion + Astro</span>
+    <div class="footer-links">
+      <a href={withBase('/rss.xml')}>RSS</a>
+      <a href={withBase('/sitemap-index.xml')}>Sitemap</a>
+      {
+        SITE.social.github && (
+          <a href={SITE.social.github} target="_blank" rel="noopener noreferrer">
+            GitHub
+          </a>
+        )
+      }
+    </div>
+  </div>
+</footer>

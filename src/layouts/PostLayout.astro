@@ -1,0 +1,124 @@
+---
+import type { MarkdownHeading } from 'astro';
+import { Image } from 'astro:assets';
+import BaseLayout from './BaseLayout.astro';
+import TableOfContents from '../components/TableOfContents.astro';
+import { estimateReadingMinutes, getPostSlug, type PostEntry } from '../utils/posts';
+import { formatDate, withBase } from '../utils/url';
+
+interface Props {
+  post: PostEntry;
+  headings: MarkdownHeading[];
+  prevPost?: PostEntry;
+  nextPost?: PostEntry;
+}
+
+const { post, headings, prevPost, nextPost } = Astro.props;
+const readingMinutes = estimateReadingMinutes(post.body);
+const hasToc = headings.some((h) => h.depth === 2 || h.depth === 3);
+const showUpdated =
+  post.data.updatedAt &&
+  formatDate(post.data.updatedAt) !== formatDate(post.data.publishedAt);
+---
+
+<BaseLayout title={post.data.title} description={post.data.summary}>
+  <div class:list={['post-shell', { 'has-toc': hasToc }]}>
+    <article class="post-article" lang={post.data.language}>
+      <header class="post-header">
+        <div class="post-card-meta">
+          <time datetime={post.data.publishedAt.toISOString()}>
+            发布于 {formatDate(post.data.publishedAt)}
+          </time>
+          {
+            showUpdated && post.data.updatedAt && (
+              <>
+                <span>·</span>
+                <span>更新于 {formatDate(post.data.updatedAt)}</span>
+              </>
+            )
+          }
+          <span>·</span>
+          <span>约 {readingMinutes} 分钟阅读</span>
+          {
+            post.data.language && (
+              <>
+                <span>·</span>
+                <span class="lang-badge">{post.data.language}</span>
+              </>
+            )
+          }
+          {
+            post.data.category && (
+              <>
+                <span>·</span>
+                <span class="category-badge">{post.data.category}</span>
+              </>
+            )
+          }
+        </div>
+
+        <h1 class="post-title">{post.data.title}</h1>
+
+        {
+          post.data.tags.length > 0 && (
+            <div class="tag-row">
+              {post.data.tags.map((tag) => (
+                <a class="tag-pill" href={withBase(`/tags/${encodeURIComponent(tag)}`)}>
+                  #{tag}
+                </a>
+              ))}
+            </div>
+          )
+        }
+      </header>
+
+      {
+        post.data.cover ? (
+          <Image
+            src={post.data.cover}
+            alt={post.data.title}
+            class="post-cover"
+          />
+        ) : (
+          post.data.coverUrl && (
+            <img src={post.data.coverUrl} alt={post.data.title} class="post-cover" />
+          )
+        )
+      }
+
+      <div class="prose">
+        <slot />
+      </div>
+
+      {
+        (prevPost || nextPost) && (
+          <nav class="post-nav" aria-label="文章导航">
+            {prevPost ? (
+              <a
+                class="post-nav-link"
+                href={withBase(`/posts/${getPostSlug(prevPost)}`)}
+              >
+                <span class="post-nav-label">← 上一篇</span>
+                <span class="post-nav-title">{prevPost.data.title}</span>
+              </a>
+            ) : (
+              <div />
+            )}
+
+            {nextPost && (
+              <a
+                class="post-nav-link next"
+                href={withBase(`/posts/${getPostSlug(nextPost)}`)}
+              >
+                <span class="post-nav-label">下一篇 →</span>
+                <span class="post-nav-title">{nextPost.data.title}</span>
+              </a>
+            )}
+          </nav>
+        )
+      }
+    </article>
+
+    <TableOfContents headings={headings} />
+  </div>
+</BaseLayout>

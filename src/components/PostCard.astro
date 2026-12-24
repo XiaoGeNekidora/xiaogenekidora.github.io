@@ -1,0 +1,86 @@
+---
+import { Image } from 'astro:assets';
+import { estimateReadingMinutes, getPostSlug, type PostEntry } from '../utils/posts';
+import { formatDate, withBase } from '../utils/url';
+
+interface Props {
+  post: PostEntry;
+}
+
+const { post } = Astro.props;
+const slug = getPostSlug(post);
+const href = withBase(`/posts/${slug}`);
+const readingMinutes = estimateReadingMinutes(post.body);
+const hasCover = Boolean(post.data.cover || post.data.coverUrl);
+---
+
+<article class:list={['post-card', { 'has-cover': hasCover }]}>
+  <div>
+    <div class="post-card-meta">
+      <time datetime={post.data.publishedAt.toISOString()}>
+        {formatDate(post.data.publishedAt)}
+      </time>
+      <span>·</span>
+      <span>约 {readingMinutes} 分钟</span>
+      {
+        post.data.language && (
+          <>
+            <span>·</span>
+            <span class="lang-badge">{post.data.language}</span>
+          </>
+        )
+      }
+      {
+        post.data.category && (
+          <>
+            <span>·</span>
+            <span class="category-badge">{post.data.category}</span>
+          </>
+        )
+      }
+    </div>
+
+    <h2 class="post-card-title">
+      <a href={href}>{post.data.title}</a>
+    </h2>
+
+    {post.data.summary && <p class="post-card-summary">{post.data.summary}</p>}
+
+    {
+      post.data.tags.length > 0 && (
+        <div class="tag-row">
+          {post.data.tags.map((tag) => (
+            <a class="tag-pill" href={withBase(`/tags/${encodeURIComponent(tag)}`)}>
+              #{tag}
+            </a>
+          ))}
+        </div>
+      )
+    }
+  </div>
+
+  {
+    post.data.cover ? (
+      <a href={href} aria-label={post.data.title}>
+        <Image
+          src={post.data.cover}
+          alt={post.data.title}
+          width={360}
+          height={225}
+          class="post-card-cover"
+        />
+      </a>
+    ) : (
+      post.data.coverUrl && (
+        <a href={href} aria-label={post.data.title}>
+          <img
+            src={post.data.coverUrl}
+            alt={post.data.title}
+            loading="lazy"
+            class="post-card-cover"
+          />
+        </a>
+      )
+    )
+  }
+</article>

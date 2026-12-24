@@ -1,0 +1,34 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PostCard from '../components/PostCard.astro';
+import { SITE } from '../site.config';
+import { getSortedPosts } from '../utils/posts';
+
+const posts = await getSortedPosts();
+---
+
+<BaseLayout>
+  <div class="content-narrow">
+    <section class="hero">
+      <h1>{SITE.title}</h1>
+      <p>{SITE.description}</p>
+    </section>
+
+    <section>
+      <h2 class="section-heading">最新文章（{posts.length}）</h2>
+      {
+        posts.length === 0 ? (
+          <p style="color: var(--text-muted);">
+            暂无已发布的文章。请在 Notion 中将文章状态设为 Published 后触发同步工作流。
+          </p>
+        ) : (
+          <div class="post-list">
+            {posts.map((post) => (
+              <PostCard post={post} />
+            ))}
+          </div>
+        )
+      }
+    </section>
+  </div>
+</BaseLayout>
