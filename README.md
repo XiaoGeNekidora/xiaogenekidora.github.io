@@ -1,3 +1,9 @@
+# XGN's Blog (3rd Gen)
+By Gemini 4
+
+Text below is written by Gemini:
+
+--- 
 # Notion + GitHub Actions + Astro 增量静态博客
 
 在 Notion 中写作，通过 **手动触发 GitHub Actions** 增量同步为本地 Markdown 与 WebP 图片，并自动构建部署到 **GitHub Pages**。
