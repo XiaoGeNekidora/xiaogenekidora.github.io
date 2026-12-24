@@ -41,6 +41,7 @@ html {
   color: var(--text);
   line-height: 1.7;
   scroll-behavior: smooth;
+  scrollbar-gutter: stable;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -243,7 +244,7 @@ img {
 
 .post-card-title {
   margin: 0 0 0.45rem;
-  font-size: 1.25rem;
+  font-size: 1.75rem;
   line-height: 1.35;
   letter-spacing: -0.015em;
 }
