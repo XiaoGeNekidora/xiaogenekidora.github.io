@@ -24,12 +24,12 @@ interface Props {
 const { tag, posts } = Astro.props;
 ---
 
-<BaseLayout title={`标签: ${tag}`} description={`包含标签 #${tag} 的文章`}>
+<BaseLayout title={`Tag: ${tag}`} description={`Articles with tag #${tag}`}>
   <div class="content-narrow">
     <header class="page-header">
       <h1>#{tag}</h1>
       <p>
-        共 {posts.length} 篇文章 · <a href={withBase('/tags')} style="color: var(--accent);">查看全部标签</a>
+         {posts.length} articles · <a href={withBase('/tags')} style="color: var(--accent);">Check all tags</a>
       </p>
     </header>
 

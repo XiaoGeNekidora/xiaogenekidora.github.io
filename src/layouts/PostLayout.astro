@@ -27,18 +27,18 @@ const showUpdated =
       <header class="post-header">
         <div class="post-card-meta">
           <time datetime={post.data.publishedAt.toISOString()}>
-            发布于 {formatDate(post.data.publishedAt)}
+            Created {formatDate(post.data.publishedAt)}
           </time>
           {
             showUpdated && post.data.updatedAt && (
               <>
                 <span>·</span>
-                <span>更新于 {formatDate(post.data.updatedAt)}</span>
+                <span>Updated {formatDate(post.data.updatedAt)}</span>
               </>
             )
           }
           <span>·</span>
-          <span>约 {readingMinutes} 分钟阅读</span>
+          <span>{readingMinutes} min</span>
           {
             post.data.language && (
               <>
@@ -92,13 +92,13 @@ const showUpdated =
 
       {
         (prevPost || nextPost) && (
-          <nav class="post-nav" aria-label="文章导航">
+          <nav class="post-nav" aria-label="Article Navigation">
             {prevPost ? (
               <a
                 class="post-nav-link"
                 href={withBase(`/posts/${getPostSlug(prevPost)}`)}
               >
-                <span class="post-nav-label">← 上一篇</span>
+                <span class="post-nav-label">← Last</span>
                 <span class="post-nav-title">{prevPost.data.title}</span>
               </a>
             ) : (
@@ -110,7 +110,7 @@ const showUpdated =
                 class="post-nav-link next"
                 href={withBase(`/posts/${getPostSlug(nextPost)}`)}
               >
-                <span class="post-nav-label">下一篇 →</span>
+                <span class="post-nav-label">Next →</span>
                 <span class="post-nav-title">{nextPost.data.title}</span>
               </a>
             )}
