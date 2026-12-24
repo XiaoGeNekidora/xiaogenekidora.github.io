@@ -28,6 +28,7 @@ const TEST_CONFIG: SyncConfig = {
     status: 'Status',
     publishedAt: 'CreatedAt',
     lastEditedAt: 'LastEdit',
+    customTime: 'CustomTime',
     tags: 'Tag',
     language: 'Language',
   },
@@ -50,6 +51,7 @@ function makeNotionPage(params: {
   tagType?: 'multi_select' | 'select';
   languages?: string[];
   languageType?: 'multi_select' | 'select';
+  customTime?: string | null;
   coverUrl?: string;
 }) {
   const createdTime = params.createdTime ?? '2026-12-10T08:00:00.000Z';
@@ -78,6 +80,10 @@ function makeNotionPage(params: {
       Status: { type: 'status', status: { name: params.status ?? 'Published' } },
       CreatedAt: { type: 'created_time', created_time: createdTime },
       LastEdit: { type: 'last_edited_time', last_edited_time: params.lastEditedTime },
+      CustomTime: {
+        type: 'date',
+        date: params.customTime ? { start: params.customTime } : null,
+      },
       Tag: tagProp,
       Language: langProp,
     },
@@ -111,6 +117,7 @@ describe('runSync end-to-end incremental lifecycle', () => {
         tagType: 'select',
         languages: ['English', '日本語'],
         languageType: 'multi_select',
+        customTime: '2021-03-30T18:15:00+08:00',
       }),
     ];
 
@@ -208,8 +215,22 @@ describe('runSync end-to-end incremental lifecycle', () => {
     expect(betaContent).toContain('[alpha](/posts/alpha-post)');
     expect(betaContent).toContain('languages:\n  - "English"\n  - "日本語"');
     expect(betaContent).toContain('- "EnglishTag"');
-    expect(betaContent).toContain('publishedAt: "2026-12-10T08:00:00.000Z"');
-    expect(betaContent).toContain('updatedAt: "2026-12-20T11:00:00.000Z"');
+    expect(betaContent).toContain('publishedAt: "2021-03-30T18:15:00+08:00"');
+    expect(betaContent).toContain('updatedAt: "2021-03-30T18:15:00+08:00"');
+
+    // Verify alpha-post (CustomTime=null) falls back to CreatedAt and LastEdit
+    const alphaContent = await fs.readFile(
+      path.join(rootDir, 'src/content/posts/alpha-post.md'),
+      'utf8',
+    );
+    expect(alphaContent).toContain('publishedAt: "2026-12-10T08:00:00.000Z"');
+    expect(alphaContent).toContain('updatedAt: "2026-12-20T10:00:00.000Z"');
+
+    // Verify manifest still tracks Notion's authoritative last_edited_time for beta-post
+    const run1Manifest = await loadManifest(path.join(rootDir, MANIFEST_FILENAME));
+    expect(run1Manifest.pages['22222222-2222-2222-2222-222222222222'].lastEditedTime).toBe(
+      '2026-12-20T11:00:00.000Z',
+    );
 
     // Verify filter_properties strictly includes only configured columns
     expect(observedFilterProps[0]).toEqual([
@@ -218,6 +239,7 @@ describe('runSync end-to-end incremental lifecycle', () => {
       'Status',
       'CreatedAt',
       'LastEdit',
+      'CustomTime',
       'Tag',
       'Language',
     ]);

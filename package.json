@@ -12,6 +12,7 @@
     "sync:dry": "tsx scripts/notion-sync/index.ts --dry-run",
     "sync:full": "tsx scripts/notion-sync/index.ts --mode=full",
     "tag:mask": "tsx scripts/make-tag-mask.ts",
+    "migrate:hexo": "tsx scripts/migrate-hexo/index.ts",
     "test": "vitest run"
   },
   "dependencies": {

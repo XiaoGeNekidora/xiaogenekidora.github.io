@@ -7,6 +7,7 @@
     "status": "Status",
     "publishedAt": "CreatedAt",
     "lastEditedAt": "LastEdit",
+    "customTime": "CustomTime",
     "tags": "Tag",
     "language": "Language"
   },

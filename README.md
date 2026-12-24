@@ -29,7 +29,8 @@
 | `Slug` | Text | URL 短路径（强烈建议填写英文/短横线；留空则自动回退为 `page_id` 前 12 位） |
 | `Status` | Status 或 Select | 仅同步值为 `Published` 的文章（`Draft` 不会同步到公开仓库） |
 | `CreatedAt` | Created time 或 Date | 创建/发布日期（留空则回退为页面 `created_time`） |
-| `LastEdit` | Last edited time 或 Date | 最后编辑时间（同步时写入 `updatedAt`；增量比对仍以页面顶层 `last_edited_time` 为准） |
+| `LastEdit` | Last edited time 或 Date | 最后编辑时间（写入 `updatedAt`；增量比对仍以页面顶层 `last_edited_time` 为准） |
+| `CustomTime` | Date（可选，可为空） | 若不为空，同时覆盖文章的 `publishedAt` 与 `updatedAt`（常用于迁移历史文章保留原始发布时间） |
 | `Tag` | Multi-select 或 Select | 标签列表（同时兼容多选与单选） |
 | `Language` | Multi-select（兼容 Select / Status / Text） | 贴文语言列表（如 `中文`、`English`，支持多语言；卡片与详情页可点击按语言筛选） |
 

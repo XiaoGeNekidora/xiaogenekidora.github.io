@@ -138,6 +138,19 @@ function extractPageMeta(
     }
   }
 
+  // Optional CustomTime override: when non-null, overrides BOTH publishedAt and updatedAt
+  // while keeping top-level page.last_edited_time untouched for incremental diffing.
+  if (p.customTime) {
+    const customProp = props[p.customTime];
+    if (customProp?.type === 'date' && customProp.date && typeof customProp.date === 'object') {
+      const start = (customProp.date as { start?: unknown }).start;
+      if (typeof start === 'string' && start.trim()) {
+        publishedAt = start.trim();
+        updatedAt = start.trim();
+      }
+    }
+  }
+
   const tagsProp = props[p.tags];
   const tags: string[] = [];
   if (tagsProp?.type === 'multi_select' && Array.isArray(tagsProp.multi_select)) {
@@ -323,6 +336,7 @@ export class NotionRestClient {
           p.status,
           p.publishedAt,
           p.lastEditedAt,
+          p.customTime,
           p.tags,
           p.language,
           p.category,

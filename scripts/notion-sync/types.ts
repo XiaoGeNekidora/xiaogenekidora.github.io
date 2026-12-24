@@ -4,6 +4,7 @@ export interface SyncPropertyMap {
   status: string;
   publishedAt: string;
   lastEditedAt?: string;
+  customTime?: string;
   tags: string;
   language?: string;
   category?: string;
