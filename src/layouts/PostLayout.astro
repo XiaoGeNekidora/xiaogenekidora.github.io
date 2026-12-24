@@ -15,7 +15,7 @@ interface Props {
 
 const { post, headings, prevPost, nextPost } = Astro.props;
 const readingMinutes = estimateReadingMinutes(post.body);
-const hasToc = headings.some((h) => h.depth === 2 || h.depth === 3);
+const hasToc = headings.some((h) => h.depth >= 1 && h.depth <= 3);
 const showUpdated =
   post.data.updatedAt &&
   formatDate(post.data.updatedAt) !== formatDate(post.data.publishedAt);

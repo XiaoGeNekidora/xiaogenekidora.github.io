@@ -19,6 +19,12 @@
   scroll-margin-top: 84px;
 }
 
+.prose h1 {
+  font-size: 1.72rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid var(--border);
+}
+
 .prose h2 {
   font-size: 1.5rem;
   padding-bottom: 0.35rem;

@@ -6,7 +6,8 @@ interface Props {
 }
 
 const { headings } = Astro.props;
-const filtered = headings.filter((h) => h.depth === 2 || h.depth === 3);
+const filtered = headings.filter((h) => h.depth >= 1 && h.depth <= 3);
+const minDepth = filtered.length > 0 ? Math.min(...filtered.map((h) => h.depth)) : 1;
 ---
 
 {
@@ -15,7 +16,7 @@ const filtered = headings.filter((h) => h.depth === 2 || h.depth === 3);
       <p class="toc-title">目录</p>
       <ul class="toc-list">
         {filtered.map((heading) => (
-          <li class:list={['toc-item', `depth-${heading.depth}`]}>
+          <li class:list={['toc-item', `level-${heading.depth - minDepth}`]}>
             <a href={`#${heading.slug}`}>{heading.text}</a>
           </li>
         ))}
