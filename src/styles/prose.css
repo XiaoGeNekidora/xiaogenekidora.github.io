@@ -271,3 +271,62 @@
   color: var(--text-muted);
   line-height: 1.5;
 }
+
+.notion-figure figcaption p {
+  margin: 0;
+}
+
+/* Notion Tabs */
+.notion-tabs {
+  margin: 1.5rem 0;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface);
+  overflow: hidden;
+}
+
+.notion-tab-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+  padding: 0.4rem 0.5rem;
+  border-bottom: 1px solid var(--border);
+  background: var(--surface-muted);
+}
+
+.notion-tab-btn {
+  appearance: none;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--text-muted);
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 500;
+  padding: 0.35rem 0.75rem;
+  border-radius: 7px;
+  cursor: pointer;
+  transition: color 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.notion-tab-btn:hover {
+  color: var(--text);
+}
+
+.notion-tab-btn[aria-selected='true'] {
+  color: var(--text);
+  background: var(--surface);
+  border-color: var(--border);
+  box-shadow: var(--shadow-sm);
+}
+
+.notion-tab-panel {
+  padding: 1rem 1.15rem;
+}
+
+.notion-tab-panel > :first-child {
+  margin-top: 0;
+}
+
+.notion-tab-panel > :last-child {
+  margin-bottom: 0;
+}

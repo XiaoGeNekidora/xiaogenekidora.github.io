@@ -38,7 +38,6 @@ zjs.nihao() //欸？EmptyClass不是空的嘛
 zjs.(nihao.shijie)(1) //对吗？
 zjs.nihao.shijie(1) //欸，不通过编译   ：（
 ```
-
 全代码：
 
 ```kotlin

@@ -33,7 +33,11 @@ notionId: "360000f0-b096-806e-9ab7-f083b12e3e23"
 
 ![Commuter列车内部，座位类似一等座？](../../assets/posts/truly-asia-exp/291b2d040677.webp)
 
-<figcaption>Commuter列车内部，座位类似一等座？</figcaption>
+<figcaption>
+
+Commuter列车内部，座位类似一等座？
+
+</figcaption>
 </figure>
 
 
@@ -49,7 +53,11 @@ notionId: "360000f0-b096-806e-9ab7-f083b12e3e23"
 
 ![列车外观@JB Sentral，非常的东南亚风格的金属车厢](../../assets/posts/truly-asia-exp/2824ddc938ca.webp)
 
-<figcaption>列车外观@JB Sentral，非常的东南亚风格的金属车厢</figcaption>
+<figcaption>
+
+列车外观@JB Sentral，非常的东南亚风格的金属车厢
+
+</figcaption>
 </figure>
 
 
@@ -69,7 +77,11 @@ notionId: "360000f0-b096-806e-9ab7-f083b12e3e23"
 
 ![华阳茶舍](../../assets/posts/truly-asia-exp/7a19721dc9d2.webp)
 
-<figcaption>华阳茶舍</figcaption>
+<figcaption>
+
+华阳茶舍
+
+</figcaption>
 </figure>
 
 
@@ -89,7 +101,11 @@ notionId: "360000f0-b096-806e-9ab7-f083b12e3e23"
 
 ![陈旭年街附近，这种小街有点像新加坡小印度，还是挺有市井风情的。](../../assets/posts/truly-asia-exp/e8957f71deba.webp)
 
-<figcaption>陈旭年街附近，这种小街有点像新加坡小印度，还是挺有市井风情的。</figcaption>
+<figcaption>
+
+陈旭年街附近，这种小街有点像新加坡小印度，还是挺有市井风情的。
+
+</figcaption>
 </figure>
 
 
@@ -105,7 +121,11 @@ notionId: "360000f0-b096-806e-9ab7-f083b12e3e23"
 
 ![柔佛古庙，没有进去](../../assets/posts/truly-asia-exp/8da4aedd34d7.webp)
 
-<figcaption>柔佛古庙，没有进去</figcaption>
+<figcaption>
+
+柔佛古庙，没有进去
+
+</figcaption>
 </figure>
 
 
@@ -129,7 +149,11 @@ notionId: "360000f0-b096-806e-9ab7-f083b12e3e23"
 
 ![光看图片感觉可能绿意盎然很舒服，但是实际上又热又晒，而且没有人行道，简直是折磨。](../../assets/posts/truly-asia-exp/a15cb0f5f85c.webp)
 
-<figcaption>光看图片感觉可能绿意盎然很舒服，但是实际上又热又晒，而且没有人行道，简直是折磨。</figcaption>
+<figcaption>
+
+光看图片感觉可能绿意盎然很舒服，但是实际上又热又晒，而且没有人行道，简直是折磨。
+
+</figcaption>
 </figure>
 
 
@@ -140,7 +164,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![免费区](../../assets/posts/truly-asia-exp/873d583fbd8a.webp)
 
-<figcaption>免费区</figcaption>
+<figcaption>
+
+免费区
+
+</figcaption>
 </figure>
 
 
@@ -153,7 +181,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![好长好长……](../../assets/posts/truly-asia-exp/33c6d0a8b202.webp)
 
-<figcaption>好长好长……</figcaption>
+<figcaption>
+
+好长好长……
+
+</figcaption>
 </figure>
 
 
@@ -211,7 +243,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![在路上能看到许多这种密集的热带经济林。ChatGPT说是油棕树。](../../assets/posts/truly-asia-exp/ba75baaf6fdd.webp)
 
-<figcaption>在路上能看到许多这种密集的热带经济林。ChatGPT说是油棕树。</figcaption>
+<figcaption>
+
+在路上能看到许多这种密集的热带经济林。ChatGPT说是油棕树。
+
+</figcaption>
 </figure>
 
 
@@ -224,16 +260,24 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![阿拉伯沙拉和某种咖喱饭](../../assets/posts/truly-asia-exp/b0e66a769788.webp)
 
-<figcaption>阿拉伯沙拉和某种咖喱饭</figcaption>
+<figcaption>
+
+阿拉伯沙拉和某种咖喱饭
+
+</figcaption>
 </figure>
 
 
 
 <figure class="notion-figure">
 
-![餐厅看到的马六甲河，类似市民公园一样，有点像秦淮河，感觉很休闲\~](../../assets/posts/truly-asia-exp/4c976e6fa6f6.webp)
+![餐厅看到的马六甲河，类似市民公园一样，有点像秦淮河，感觉很休闲~](../../assets/posts/truly-asia-exp/4c976e6fa6f6.webp)
 
-<figcaption>餐厅看到的马六甲河，类似市民公园一样，有点像秦淮河，感觉很休闲\~</figcaption>
+<figcaption>
+
+餐厅看到的马六甲河，类似市民公园一样，有点像秦淮河，感觉很休闲\~
+
+</figcaption>
 </figure>
 
 
@@ -246,7 +290,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![晚上的马六甲河](../../assets/posts/truly-asia-exp/9fa99de9f9b3.webp)
 
-<figcaption>晚上的马六甲河</figcaption>
+<figcaption>
+
+晚上的马六甲河
+
+</figcaption>
 </figure>
 
 
@@ -255,16 +303,24 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![五颜六色的街道+热带树！](../../assets/posts/truly-asia-exp/4f6c28595607.webp)
 
-<figcaption>五颜六色的街道+热带树！</figcaption>
+<figcaption>
+
+五颜六色的街道+热带树！
+
+</figcaption>
 </figure>
 
 
 
 <figure class="notion-figure">
 
-![\[Cendol\](https://zh.wikipedia.org/wiki/%E7%85%8E%E8%95%8A)：一种冰品](../../assets/posts/truly-asia-exp/21359a61bc6b.webp)
+![Cendol：一种冰品](../../assets/posts/truly-asia-exp/21359a61bc6b.webp)
 
-<figcaption>[Cendol](https://zh.wikipedia.org/wiki/%E7%85%8E%E8%95%8A)：一种冰品</figcaption>
+<figcaption>
+
+[Cendol](https://zh.wikipedia.org/wiki/%E7%85%8E%E8%95%8A)：一种冰品
+
+</figcaption>
 </figure>
 
 
@@ -277,7 +333,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![酒店设计是一个U形，中间是咖啡厅](../../assets/posts/truly-asia-exp/a0e486b35d20.webp)
 
-<figcaption>酒店设计是一个U形，中间是咖啡厅</figcaption>
+<figcaption>
+
+酒店设计是一个U形，中间是咖啡厅
+
+</figcaption>
 </figure>
 
 
@@ -293,7 +353,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![工业混搭风的早餐厅](../../assets/posts/truly-asia-exp/24e3ef8ef1a2.webp)
 
-<figcaption>工业混搭风的早餐厅</figcaption>
+<figcaption>
+
+工业混搭风的早餐厅
+
+</figcaption>
 </figure>
 
 
@@ -309,7 +373,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![英式主食](../../assets/posts/truly-asia-exp/832a2ec5e7a2.webp)
 
-<figcaption>英式主食</figcaption>
+<figcaption>
+
+英式主食
+
+</figcaption>
 </figure>
 
 
@@ -340,7 +408,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![小心地面烫脚！](../../assets/posts/truly-asia-exp/4d2987444edf.webp)
 
-<figcaption>小心地面烫脚！</figcaption>
+<figcaption>
+
+小心地面烫脚！
+
+</figcaption>
 </figure>
 
 
@@ -356,7 +428,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![能听到海的声音](../../assets/posts/truly-asia-exp/9a1a8a125ef8.webp)
 
-<figcaption>能听到海的声音</figcaption>
+<figcaption>
+
+能听到海的声音
+
+</figcaption>
 </figure>
 
 
@@ -374,7 +450,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![鸡场街，类似华人街？商业化程度很高，所以基本上就是走走看看。这种建筑很像民国时期的南方，骑楼古色古香。](../../assets/posts/truly-asia-exp/410acfc85302.webp)
 
-<figcaption>鸡场街，类似华人街？商业化程度很高，所以基本上就是走走看看。这种建筑很像民国时期的南方，骑楼古色古香。</figcaption>
+<figcaption>
+
+鸡场街，类似华人街？商业化程度很高，所以基本上就是走走看看。这种建筑很像民国时期的南方，骑楼古色古香。
+
+</figcaption>
 </figure>
 
 
@@ -390,7 +470,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![午饭Laksa和五香卷，娘惹菜](../../assets/posts/truly-asia-exp/90eb61514a5b.webp)
 
-<figcaption>午饭Laksa和五香卷，娘惹菜</figcaption>
+<figcaption>
+
+午饭Laksa和五香卷，娘惹菜
+
+</figcaption>
 </figure>
 
 
@@ -406,7 +490,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![冰品](../../assets/posts/truly-asia-exp/12eb4425f197.webp)
 
-<figcaption>冰品</figcaption>
+<figcaption>
+
+冰品
+
+</figcaption>
 </figure>
 
 
@@ -422,7 +510,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![马六甲河（白天的样子）](../../assets/posts/truly-asia-exp/8bbfd7672787.webp)
 
-<figcaption>马六甲河（白天的样子）</figcaption>
+<figcaption>
+
+马六甲河（白天的样子）
+
+</figcaption>
 </figure>
 
 
@@ -431,16 +523,24 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![马六甲皇宫博物馆。里面展示了马来王朝的辉煌。介绍了马来英雄故事，当时的服饰工具等等，不过很多介绍是马来语only的。除了建筑本身很有民族特色，里面能学到许多民族和历史的知识，我觉得很值得一看。乍一看，这个建筑样式有点像日本，好像也是全木的，采用了类似榫卯结构的建筑方法，没怎么使用钉子。缺点：里面空调是随机刷新的，只有一层部分地方有，其他地方全是风扇。](../../assets/posts/truly-asia-exp/f727fbe40eb4.webp)
 
-<figcaption>马六甲皇宫博物馆。里面展示了马来王朝的辉煌。介绍了马来英雄故事，当时的服饰工具等等，不过很多介绍是马来语only的。除了建筑本身很有民族特色，里面能学到许多民族和历史的知识，我觉得很值得一看。乍一看，这个建筑样式有点像日本，好像也是全木的，采用了类似榫卯结构的建筑方法，没怎么使用钉子。缺点：里面空调是随机刷新的，只有一层部分地方有，其他地方全是风扇。</figcaption>
+<figcaption>
+
+马六甲皇宫博物馆。里面展示了马来王朝的辉煌。介绍了马来英雄故事，当时的服饰工具等等，不过很多介绍是马来语only的。除了建筑本身很有民族特色，里面能学到许多民族和历史的知识，我觉得很值得一看。乍一看，这个建筑样式有点像日本，好像也是全木的，采用了类似榫卯结构的建筑方法，没怎么使用钉子。缺点：里面空调是随机刷新的，只有一层部分地方有，其他地方全是风扇。
+
+</figcaption>
 </figure>
 
 
 
 <figure class="notion-figure">
 
-![\[旅人蕉\](https://zh.wikipedia.org/zh-cn/%E6%97%85%E4%BA%BA%E8%95%89)](../../assets/posts/truly-asia-exp/8c61031e2ff4.webp)
+![旅人蕉](../../assets/posts/truly-asia-exp/8c61031e2ff4.webp)
 
-<figcaption>[旅人蕉](https://zh.wikipedia.org/zh-cn/%E6%97%85%E4%BA%BA%E8%95%89)</figcaption>
+<figcaption>
+
+[旅人蕉](https://zh.wikipedia.org/zh-cn/%E6%97%85%E4%BA%BA%E8%95%89)
+
+</figcaption>
 </figure>
 
 
@@ -456,7 +556,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![荷兰红房（白天）](../../assets/posts/truly-asia-exp/2418436da416.webp)
 
-<figcaption>荷兰红房（白天）</figcaption>
+<figcaption>
+
+荷兰红房（白天）
+
+</figcaption>
 </figure>
 
 
@@ -489,7 +593,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![旧教堂。看着像战争遗骸，实际上也是。](../../assets/posts/truly-asia-exp/248e74de64f4.webp)
 
-<figcaption>旧教堂。看着像战争遗骸，实际上也是。</figcaption>
+<figcaption>
+
+旧教堂。看着像战争遗骸，实际上也是。
+
+</figcaption>
 </figure>
 
 
@@ -505,7 +613,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![旧教堂里面展示了许多历史碑迹。](../../assets/posts/truly-asia-exp/7b5193a88aa3.webp)
 
-<figcaption>旧教堂里面展示了许多历史碑迹。</figcaption>
+<figcaption>
+
+旧教堂里面展示了许多历史碑迹。
+
+</figcaption>
 </figure>
 
 
@@ -544,7 +656,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![位于KL南侧的客运站。高铁站っぽい？](../../assets/posts/truly-asia-exp/be5fa265db49.webp)
 
-<figcaption>位于KL南侧的客运站。高铁站っぽい？</figcaption>
+<figcaption>
+
+位于KL南侧的客运站。高铁站っぽい？
+
+</figcaption>
 </figure>
 
 
@@ -560,7 +676,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![铁路，嘿嘿，还是复复线。说起来附近铁路很多，还有高架和铁路立交，有的看的。](../../assets/posts/truly-asia-exp/e525bfcb16b5.webp)
 
-<figcaption>铁路，嘿嘿，还是复复线。说起来附近铁路很多，还有高架和铁路立交，有的看的。</figcaption>
+<figcaption>
+
+铁路，嘿嘿，还是复复线。说起来附近铁路很多，还有高架和铁路立交，有的看的。
+
+</figcaption>
 </figure>
 
 
@@ -580,9 +700,13 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 <figure class="notion-figure">
 
-![8号线，轻轨。运量堪比芜湖轨道交通，班次也不多（\~8分钟），体感极差。而且无障碍不好，需要带着大箱子爬上爬下。](../../assets/posts/truly-asia-exp/6a34dd023ed1.webp)
+![8号线，轻轨。运量堪比芜湖轨道交通，班次也不多（~8分钟），体感极差。而且无障碍不好，需要带着大箱子爬上爬下。](../../assets/posts/truly-asia-exp/6a34dd023ed1.webp)
 
-<figcaption>8号线，轻轨。运量堪比芜湖轨道交通，班次也不多（\~8分钟），体感极差。而且无障碍不好，需要带着大箱子爬上爬下。</figcaption>
+<figcaption>
+
+8号线，轻轨。运量堪比芜湖轨道交通，班次也不多（\~8分钟），体感极差。而且无障碍不好，需要带着大箱子爬上爬下。
+
+</figcaption>
 </figure>
 
 
@@ -615,7 +739,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![窗外的景色，可以看到8号线轻轨的线路。还是很发达的，就是还是有一些不是很好看也不是很方便的老城区。昨天经过楼下那片区域时全是泥泞。](../../assets/posts/truly-asia-exp/9b7145af768b.webp)
 
-<figcaption>窗外的景色，可以看到8号线轻轨的线路。还是很发达的，就是还是有一些不是很好看也不是很方便的老城区。昨天经过楼下那片区域时全是泥泞。</figcaption>
+<figcaption>
+
+窗外的景色，可以看到8号线轻轨的线路。还是很发达的，就是还是有一些不是很好看也不是很方便的老城区。昨天经过楼下那片区域时全是泥泞。
+
+</figcaption>
 </figure>
 
 
@@ -631,7 +759,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![夜景，非常的繁华啊](../../assets/posts/truly-asia-exp/bca039979af4.webp)
 
-<figcaption>夜景，非常的繁华啊</figcaption>
+<figcaption>
+
+夜景，非常的繁华啊
+
+</figcaption>
 </figure>
 
 
@@ -647,7 +779,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![乞丐版无边界泳池，需要刁钻的拍摄角度达成无边界的效果](../../assets/posts/truly-asia-exp/5403da73db63.webp)
 
-<figcaption>乞丐版无边界泳池，需要刁钻的拍摄角度达成无边界的效果</figcaption>
+<figcaption>
+
+乞丐版无边界泳池，需要刁钻的拍摄角度达成无边界的效果
+
+</figcaption>
 </figure>
 
 
@@ -667,7 +803,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![巨大神像的魄力。顺便一提这个台阶真的很陡很窄。](../../assets/posts/truly-asia-exp/1bebf15227cd.webp)
 
-<figcaption>巨大神像的魄力。顺便一提这个台阶真的很陡很窄。</figcaption>
+<figcaption>
+
+巨大神像的魄力。顺便一提这个台阶真的很陡很窄。
+
+</figcaption>
 </figure>
 
 
@@ -683,7 +823,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![门前广场上真的是挤满了鸽子，飞起来能遮蔽天日。](../../assets/posts/truly-asia-exp/f6370adc95bb.webp)
 
-<figcaption>门前广场上真的是挤满了鸽子，飞起来能遮蔽天日。</figcaption>
+<figcaption>
+
+门前广场上真的是挤满了鸽子，飞起来能遮蔽天日。
+
+</figcaption>
 </figure>
 
 
@@ -699,7 +843,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![肆无忌惮的猴哥。还有人的防晒霜被猴子抢走了。](../../assets/posts/truly-asia-exp/dfb5ff7c563b.webp)
 
-<figcaption>肆无忌惮的猴哥。还有人的防晒霜被猴子抢走了。</figcaption>
+<figcaption>
+
+肆无忌惮的猴哥。还有人的防晒霜被猴子抢走了。
+
+</figcaption>
 </figure>
 
 
@@ -726,7 +874,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![内部类似溶洞，别有洞天，和外面别然是另一幅光景。有一种说不出来的奇特感。感觉回到了我玩Minecraft当山里洞人的时光。](../../assets/posts/truly-asia-exp/a4f35f30c553.webp)
 
-<figcaption>内部类似溶洞，别有洞天，和外面别然是另一幅光景。有一种说不出来的奇特感。感觉回到了我玩Minecraft当山里洞人的时光。</figcaption>
+<figcaption>
+
+内部类似溶洞，别有洞天，和外面别然是另一幅光景。有一种说不出来的奇特感。感觉回到了我玩Minecraft当山里洞人的时光。
+
+</figcaption>
 </figure>
 
 
@@ -757,7 +909,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![Pavilion门前，前面是铁路线，有点日本的感觉。很有大都市的风味。](../../assets/posts/truly-asia-exp/a5e4fbac4ccb.webp)
 
-<figcaption>Pavilion门前，前面是铁路线，有点日本的感觉。很有大都市的风味。</figcaption>
+<figcaption>
+
+Pavilion门前，前面是铁路线，有点日本的感觉。很有大都市的风味。
+
+</figcaption>
 </figure>
 
 
@@ -773,7 +929,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![Pavilion和KLCC的联络桥，说是联络桥其实有数km长。在夏日炎炎和常年阴雨的马来西亚属于很地域特色的城市设计了，我很喜欢。](../../assets/posts/truly-asia-exp/e403200af1c7.webp)
 
-<figcaption>Pavilion和KLCC的联络桥，说是联络桥其实有数km长。在夏日炎炎和常年阴雨的马来西亚属于很地域特色的城市设计了，我很喜欢。</figcaption>
+<figcaption>
+
+Pavilion和KLCC的联络桥，说是联络桥其实有数km长。在夏日炎炎和常年阴雨的马来西亚属于很地域特色的城市设计了，我很喜欢。
+
+</figcaption>
 </figure>
 
 
@@ -789,7 +949,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![总感觉城市中总是突然冒出来格格不入的房子。](../../assets/posts/truly-asia-exp/147ef709e293.webp)
 
-<figcaption>总感觉城市中总是突然冒出来格格不入的房子。</figcaption>
+<figcaption>
+
+总感觉城市中总是突然冒出来格格不入的房子。
+
+</figcaption>
 </figure>
 
 
@@ -811,7 +975,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![KLCC前的广场，能看到吉隆坡塔和石油双子塔。高楼衬着绿意盎然的城市公园大好き，充满了千禧科幻感。有点南京河西的感觉。](../../assets/posts/truly-asia-exp/b9d64c7ce9bb.webp)
 
-<figcaption>KLCC前的广场，能看到吉隆坡塔和石油双子塔。高楼衬着绿意盎然的城市公园大好き，充满了千禧科幻感。有点南京河西的感觉。</figcaption>
+<figcaption>
+
+KLCC前的广场，能看到吉隆坡塔和石油双子塔。高楼衬着绿意盎然的城市公园大好き，充满了千禧科幻感。有点南京河西的感觉。
+
+</figcaption>
 </figure>
 
 
@@ -827,7 +995,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![新加坡和马来西亚都很常见的水上乐园，还有大蓝鲸（）](../../assets/posts/truly-asia-exp/e4b3a4072c4f.webp)
 
-<figcaption>新加坡和马来西亚都很常见的水上乐园，还有大蓝鲸（）</figcaption>
+<figcaption>
+
+新加坡和马来西亚都很常见的水上乐园，还有大蓝鲸（）
+
+</figcaption>
 </figure>
 
 
@@ -843,7 +1015,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![KLCC门前的喷泉。晚上会有声光表演。表演平凡，节拍一直因为水的延迟可能没算好，没怎么对上。](../../assets/posts/truly-asia-exp/346a15e51c81.webp)
 
-<figcaption>KLCC门前的喷泉。晚上会有声光表演。表演平凡，节拍一直因为水的延迟可能没算好，没怎么对上。</figcaption>
+<figcaption>
+
+KLCC门前的喷泉。晚上会有声光表演。表演平凡，节拍一直因为水的延迟可能没算好，没怎么对上。
+
+</figcaption>
 </figure>
 
 
@@ -852,7 +1028,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![夜景。可惜没有马来西亚国旗配色版。](../../assets/posts/truly-asia-exp/a38351f5c888.webp)
 
-<figcaption>夜景。可惜没有马来西亚国旗配色版。</figcaption>
+<figcaption>
+
+夜景。可惜没有马来西亚国旗配色版。
+
+</figcaption>
 </figure>
 
 
@@ -872,7 +1052,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![饮料可以续杯大赞！而且这么大的杯子喝起来真的很爽！](../../assets/posts/truly-asia-exp/eb24fc2c1af4.webp)
 
-<figcaption>饮料可以续杯大赞！而且这么大的杯子喝起来真的很爽！</figcaption>
+<figcaption>
+
+饮料可以续杯大赞！而且这么大的杯子喝起来真的很爽！
+
+</figcaption>
 </figure>
 
 
@@ -888,7 +1072,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![汉堡不错！](../../assets/posts/truly-asia-exp/82d2dec577d1.webp)
 
-<figcaption>汉堡不错！</figcaption>
+<figcaption>
+
+汉堡不错！
+
+</figcaption>
 </figure>
 
 
@@ -910,7 +1098,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![下面的是墨西哥春卷。](../../assets/posts/truly-asia-exp/50130cf77170.webp)
 
-<figcaption>下面的是墨西哥春卷。</figcaption>
+<figcaption>
+
+下面的是墨西哥春卷。
+
+</figcaption>
 </figure>
 
 
@@ -939,7 +1131,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![占美清真寺，附近也是巴生河和刚巴克河的交汇处。显然，没有我想象的那么宏大，就是两条水渠自然的合并了……有趣的是，这里列了一个“要保护水资源和河流哦”的牌子，然而在下游我们就看到大量的垃圾和污水被排入河中，河水浑浊不堪(lll￢ω￢)](../../assets/posts/truly-asia-exp/005154fa618b.webp)
 
-<figcaption>占美清真寺，附近也是巴生河和刚巴克河的交汇处。显然，没有我想象的那么宏大，就是两条水渠自然的合并了……有趣的是，这里列了一个“要保护水资源和河流哦”的牌子，然而在下游我们就看到大量的垃圾和污水被排入河中，河水浑浊不堪(lll￢ω￢)</figcaption>
+<figcaption>
+
+占美清真寺，附近也是巴生河和刚巴克河的交汇处。显然，没有我想象的那么宏大，就是两条水渠自然的合并了……有趣的是，这里列了一个“要保护水资源和河流哦”的牌子，然而在下游我们就看到大量的垃圾和污水被排入河中，河水浑浊不堪(lll￢ω￢)
+
+</figcaption>
 </figure>
 
 
@@ -948,7 +1144,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![独立广场，当天正在举办读书节。不仅有许多卖书的摊贩和出版社参加，还请人做了舞台表演和活动。这个广场本身和新加坡的设计很像，奢侈的使用大片绿地，看着不错。](../../assets/posts/truly-asia-exp/20b9e630c54e.webp)
 
-<figcaption>独立广场，当天正在举办读书节。不仅有许多卖书的摊贩和出版社参加，还请人做了舞台表演和活动。这个广场本身和新加坡的设计很像，奢侈的使用大片绿地，看着不错。</figcaption>
+<figcaption>
+
+独立广场，当天正在举办读书节。不仅有许多卖书的摊贩和出版社参加，还请人做了舞台表演和活动。这个广场本身和新加坡的设计很像，奢侈的使用大片绿地，看着不错。
+
+</figcaption>
 </figure>
 
 
@@ -964,7 +1164,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![苏丹阿都沙末大厦。建于 19 世纪的宏伟政府大楼，设有铜制圆顶，以及拥有重达 1 吨的大钟的大钟楼（Google）。](../../assets/posts/truly-asia-exp/44eb76cc15cf.webp)
 
-<figcaption>苏丹阿都沙末大厦。建于 19 世纪的宏伟政府大楼，设有铜制圆顶，以及拥有重达 1 吨的大钟的大钟楼（Google）。</figcaption>
+<figcaption>
+
+苏丹阿都沙末大厦。建于 19 世纪的宏伟政府大楼，设有铜制圆顶，以及拥有重达 1 吨的大钟的大钟楼（Google）。
+
+</figcaption>
 </figure>
 
 
@@ -980,7 +1184,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![在设计上，我们能看到不仅有西洋风的建筑风格，还融合了穆斯林的元素。](../../assets/posts/truly-asia-exp/4abf7815bbf3.webp)
 
-<figcaption>在设计上，我们能看到不仅有西洋风的建筑风格，还融合了穆斯林的元素。</figcaption>
+<figcaption>
+
+在设计上，我们能看到不仅有西洋风的建筑风格，还融合了穆斯林的元素。
+
+</figcaption>
 </figure>
 
 
@@ -1043,7 +1251,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![Jalan Petaling。华人街，里面全是商店，卖的也没有什么特色，因为游人很多商家也很多很杂乱。我个人不是很喜欢 ☹️不过应该有人会喜欢这种热闹充满小市场气息的感觉吧](../../assets/posts/truly-asia-exp/278f553ec15b.webp)
 
-<figcaption>Jalan Petaling。华人街，里面全是商店，卖的也没有什么特色，因为游人很多商家也很多很杂乱。我个人不是很喜欢 ☹️不过应该有人会喜欢这种热闹充满小市场气息的感觉吧</figcaption>
+<figcaption>
+
+Jalan Petaling。华人街，里面全是商店，卖的也没有什么特色，因为游人很多商家也很多很杂乱。我个人不是很喜欢 ☹️不过应该有人会喜欢这种热闹充满小市场气息的感觉吧
+
+</figcaption>
 </figure>
 
 
@@ -1052,7 +1264,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![鬼仔巷，年轻人的壁画墙。这让我想起厦门的猫巷。难道全世界的年轻人都喜欢在这种小巷子里发扬自己的特性嘛？](../../assets/posts/truly-asia-exp/84450a430623.webp)
 
-<figcaption>鬼仔巷，年轻人的壁画墙。这让我想起厦门的猫巷。难道全世界的年轻人都喜欢在这种小巷子里发扬自己的特性嘛？</figcaption>
+<figcaption>
+
+鬼仔巷，年轻人的壁画墙。这让我想起厦门的猫巷。难道全世界的年轻人都喜欢在这种小巷子里发扬自己的特性嘛？
+
+</figcaption>
 </figure>
 
 
@@ -1079,7 +1295,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![不知道哪里拐进去就能看到这个巷子。你跟我说在中国哪个老胡同我都信。](../../assets/posts/truly-asia-exp/0f62b9bd3d1a.webp)
 
-<figcaption>不知道哪里拐进去就能看到这个巷子。你跟我说在中国哪个老胡同我都信。</figcaption>
+<figcaption>
+
+不知道哪里拐进去就能看到这个巷子。你跟我说在中国哪个老胡同我都信。
+
+</figcaption>
 </figure>
 
 
@@ -1101,7 +1321,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![斯里玛哈马廉曼兴都庙，一般通过印度寺庙。](../../assets/posts/truly-asia-exp/1adc3347b9f1.webp)
 
-<figcaption>斯里玛哈马廉曼兴都庙，一般通过印度寺庙。</figcaption>
+<figcaption>
+
+斯里玛哈马廉曼兴都庙，一般通过印度寺庙。
+
+</figcaption>
 </figure>
 
 
@@ -1117,7 +1341,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![茨场街关帝庙，和印度寺庙几乎在一起。](../../assets/posts/truly-asia-exp/d3bcb2d7daf6.webp)
 
-<figcaption>茨场街关帝庙，和印度寺庙几乎在一起。</figcaption>
+<figcaption>
+
+茨场街关帝庙，和印度寺庙几乎在一起。
+
+</figcaption>
 </figure>
 
 
@@ -1135,7 +1363,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![烧卖和虾饺Q弹，流沙包咸香，除此之外还有蛋挞（没有华阳的好吃）、叉烧包都不赖](../../assets/posts/truly-asia-exp/22ec5f0497db.webp)
 
-<figcaption>烧卖和虾饺Q弹，流沙包咸香，除此之外还有蛋挞（没有华阳的好吃）、叉烧包都不赖</figcaption>
+<figcaption>
+
+烧卖和虾饺Q弹，流沙包咸香，除此之外还有蛋挞（没有华阳的好吃）、叉烧包都不赖
+
+</figcaption>
 </figure>
 
 
@@ -1155,7 +1387,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![即将要进入“八号出口”世界般的车站入口](../../assets/posts/truly-asia-exp/c824d18864bb.webp)
 
-<figcaption>即将要进入“八号出口”世界般的车站入口</figcaption>
+<figcaption>
+
+即将要进入“八号出口”世界般的车站入口
+
+</figcaption>
 </figure>
 
 
@@ -1171,7 +1407,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![不知道为什么露天的穹顶，是不是玻璃碎了形成的呢？](../../assets/posts/truly-asia-exp/d907deebde4c.webp)
 
-<figcaption>不知道为什么露天的穹顶，是不是玻璃碎了形成的呢？</figcaption>
+<figcaption>
+
+不知道为什么露天的穹顶，是不是玻璃碎了形成的呢？
+
+</figcaption>
 </figure>
 
 
@@ -1189,9 +1429,13 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 <figure class="notion-figure">
 
-![非常的华丽！sukisuki\~](../../assets/posts/truly-asia-exp/cf80906fba46.webp)
+![非常的华丽！sukisuki~](../../assets/posts/truly-asia-exp/cf80906fba46.webp)
 
-<figcaption>非常的华丽！sukisuki\~</figcaption>
+<figcaption>
+
+非常的华丽！sukisuki\~
+
+</figcaption>
 </figure>
 
 
@@ -1200,16 +1444,24 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![尖锐星形的顶是特色](../../assets/posts/truly-asia-exp/bec44b2ead46.webp)
 
-<figcaption>尖锐星形的顶是特色</figcaption>
+<figcaption>
+
+尖锐星形的顶是特色
+
+</figcaption>
 </figure>
 
 
 
 <figure class="notion-figure">
 
-![右侧是Keretapi Tanah Melayu Berhad (KTMB)，新老建筑的结合。天气不错\~](../../assets/posts/truly-asia-exp/ecb68b971ca9.webp)
+![右侧是Keretapi Tanah Melayu Berhad (KTMB)，新老建筑的结合。天气不错~](../../assets/posts/truly-asia-exp/ecb68b971ca9.webp)
 
-<figcaption>右侧是Keretapi Tanah Melayu Berhad (KTMB)，新老建筑的结合。天气不错\~</figcaption>
+<figcaption>
+
+右侧是Keretapi Tanah Melayu Berhad (KTMB)，新老建筑的结合。天气不错\~
+
+</figcaption>
 </figure>
 
 
@@ -1218,7 +1470,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![侧面拍摄](../../assets/posts/truly-asia-exp/4a3b88515717.webp)
 
-<figcaption>侧面拍摄</figcaption>
+<figcaption>
+
+侧面拍摄
+
+</figcaption>
 </figure>
 
 
@@ -1233,7 +1489,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![地标性的像灯塔？荧光棒？一样的建筑。在酒店里都能看到](../../assets/posts/truly-asia-exp/5e794ac86154.webp)
 
-<figcaption>地标性的像灯塔？荧光棒？一样的建筑。在酒店里都能看到</figcaption>
+<figcaption>
+
+地标性的像灯塔？荧光棒？一样的建筑。在酒店里都能看到
+
+</figcaption>
 </figure>
 
 
@@ -1242,7 +1502,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![圣诞风？的商场内部](../../assets/posts/truly-asia-exp/c342f54de517.webp)
 
-<figcaption>圣诞风？的商场内部</figcaption>
+<figcaption>
+
+圣诞风？的商场内部
+
+</figcaption>
 </figure>
 
 
@@ -1258,7 +1522,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![晚餐，娘惹菜，有satay，炒饭等。是某大众点评数一数二的高分娘惹连锁餐饮，但是上菜慢、口味普通，性价比也不高。很不推荐。](../../assets/posts/truly-asia-exp/96f5d6533e85.webp)
 
-<figcaption>晚餐，娘惹菜，有satay，炒饭等。是某大众点评数一数二的高分娘惹连锁餐饮，但是上菜慢、口味普通，性价比也不高。很不推荐。</figcaption>
+<figcaption>
+
+晚餐，娘惹菜，有satay，炒饭等。是某大众点评数一数二的高分娘惹连锁餐饮，但是上菜慢、口味普通，性价比也不高。很不推荐。
+
+</figcaption>
 </figure>
 
 
@@ -1332,7 +1600,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![休息室 Ruby Lounge，外面能够直接看到KTM Kommuter的站台和楼下<s>庶民</s>。休息室里有免费的饮料茶包、milo包、咖啡包，还有免费的面包和粽子啥的。休息室里大多数都是外国人](../../assets/posts/truly-asia-exp/2d2ab03107ef.webp)
 
-<figcaption>休息室 Ruby Lounge，外面能够直接看到KTM Kommuter的站台和楼下<s>庶民</s>。休息室里有免费的饮料茶包、milo包、咖啡包，还有免费的面包和粽子啥的。休息室里大多数都是外国人</figcaption>
+<figcaption>
+
+休息室 Ruby Lounge，外面能够直接看到KTM Kommuter的站台和楼下<s>庶民</s>。休息室里有免费的饮料茶包、milo包、咖啡包，还有免费的面包和粽子啥的。休息室里大多数都是外国人
+
+</figcaption>
 </figure>
 
 
@@ -1348,7 +1620,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![车内布局1+2。这个车型和座椅非常熟悉？没错这是中国中车CRRC产的车。](../../assets/posts/truly-asia-exp/afee50eb5e8c.webp)
 
-<figcaption>车内布局1+2。这个车型和座椅非常熟悉？没错这是中国中车CRRC产的车。</figcaption>
+<figcaption>
+
+车内布局1+2。这个车型和座椅非常熟悉？没错这是中国中车CRRC产的车。
+
+</figcaption>
 </figure>
 
 
@@ -1364,7 +1640,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![车上送的饭，狠辣。饮料不仅送了水还送了橙汁。“山东花生”每人两袋。除此之外还有一个pandan蛋糕+tea/coffee当早饭。我以为是拉茶（teh tarik），结果就是普通的红茶茶包。](../../assets/posts/truly-asia-exp/b232cb5982c6.webp)
 
-<figcaption>车上送的饭，狠辣。饮料不仅送了水还送了橙汁。“山东花生”每人两袋。除此之外还有一个pandan蛋糕+tea/coffee当早饭。我以为是拉茶（teh tarik），结果就是普通的红茶茶包。</figcaption>
+<figcaption>
+
+车上送的饭，狠辣。饮料不仅送了水还送了橙汁。“山东花生”每人两袋。除此之外还有一个pandan蛋糕+tea/coffee当早饭。我以为是拉茶（teh tarik），结果就是普通的红茶茶包。
+
+</figcaption>
 </figure>
 
 
@@ -1382,7 +1662,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![Kolam Bukit Merah（红山水池？），列车行驶在水上](../../assets/posts/truly-asia-exp/6464470e298d.webp)
 
-<figcaption>Kolam Bukit Merah（红山水池？），列车行驶在水上</figcaption>
+<figcaption>
+
+Kolam Bukit Merah（红山水池？），列车行驶在水上
+
+</figcaption>
 </figure>
 
 
@@ -1391,7 +1675,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![4个小时（+30分钟晚点）后到达终点站Butterworth<s>黄油值</s>](../../assets/posts/truly-asia-exp/7bb8813b7c53.webp)
 
-<figcaption>4个小时（+30分钟晚点）后到达终点站Butterworth<s>黄油值</s></figcaption>
+<figcaption>
+
+4个小时（+30分钟晚点）后到达终点站Butterworth<s>黄油值</s>
+
+</figcaption>
 </figure>
 
 
@@ -1409,7 +1697,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![好位置都被占完了！](../../assets/posts/truly-asia-exp/ba564a756832.webp)
 
-<figcaption>好位置都被占完了！</figcaption>
+<figcaption>
+
+好位置都被占完了！
+
+</figcaption>
 </figure>
 
 
@@ -1425,7 +1717,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![大部分人甚至连座位都没有只能站着](../../assets/posts/truly-asia-exp/88fbc4a3475c.webp)
 
-<figcaption>大部分人甚至连座位都没有只能站着</figcaption>
+<figcaption>
+
+大部分人甚至连座位都没有只能站着
+
+</figcaption>
 </figure>
 
 
@@ -1445,7 +1741,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![酒店窗景](../../assets/posts/truly-asia-exp/53a6f17cebbc.webp)
 
-<figcaption>酒店窗景</figcaption>
+<figcaption>
+
+酒店窗景
+
+</figcaption>
 </figure>
 
 
@@ -1460,7 +1760,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![炸鸡饭评价：拉完了，啥都没有只有几块鸡和预制煎蛋](../../assets/posts/truly-asia-exp/065d9fe6e5ed.webp)
 
-<figcaption>炸鸡饭评价：拉完了，啥都没有只有几块鸡和预制煎蛋</figcaption>
+<figcaption>
+
+炸鸡饭评价：拉完了，啥都没有只有几块鸡和预制煎蛋
+
+</figcaption>
 </figure>
 
 
@@ -1526,7 +1830,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![这个自行车不是画的](../../assets/posts/truly-asia-exp/90b62b6ece14.webp)
 
-<figcaption>这个自行车不是画的</figcaption>
+<figcaption>
+
+这个自行车不是画的
+
+</figcaption>
 </figure>
 
 
@@ -1550,7 +1858,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![木板下面就是水面，走在上面嘎吱嘎吱的有点心惊胆战，特别是越深入水里木板越窄。](../../assets/posts/truly-asia-exp/096de2cda876.webp)
 
-<figcaption>木板下面就是水面，走在上面嘎吱嘎吱的有点心惊胆战，特别是越深入水里木板越窄。</figcaption>
+<figcaption>
+
+木板下面就是水面，走在上面嘎吱嘎吱的有点心惊胆战，特别是越深入水里木板越窄。
+
+</figcaption>
 </figure>
 
 
@@ -1559,7 +1871,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![观鸟区打过来了](../../assets/posts/truly-asia-exp/3eb366f1dbf1.webp)
 
-<figcaption>观鸟区打过来了</figcaption>
+<figcaption>
+
+观鸟区打过来了
+
+</figcaption>
 </figure>
 
 
@@ -1603,7 +1919,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![市政厅](../../assets/posts/truly-asia-exp/2e178dbcf5d3.webp)
 
-<figcaption>市政厅</figcaption>
+<figcaption>
+
+市政厅
+
+</figcaption>
 </figure>
 
 
@@ -1616,7 +1936,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![旧关仔角钟楼](../../assets/posts/truly-asia-exp/ddec079e8d67.webp)
 
-<figcaption>旧关仔角钟楼</figcaption>
+<figcaption>
+
+旧关仔角钟楼
+
+</figcaption>
 </figure>
 
 
@@ -1625,7 +1949,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![好像是停业的酒店。这条街上都是这种白色欧式建筑，反映出了英国的殖民历史。](../../assets/posts/truly-asia-exp/b6acb896ac33.webp)
 
-<figcaption>好像是停业的酒店。这条街上都是这种白色欧式建筑，反映出了英国的殖民历史。</figcaption>
+<figcaption>
+
+好像是停业的酒店。这条街上都是这种白色欧式建筑，反映出了英国的殖民历史。
+
+</figcaption>
 </figure>
 
 
@@ -1642,7 +1970,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![很可惜，登山当日能见度不是很好。](../../assets/posts/truly-asia-exp/d9b95503d231.webp)
 
-<figcaption>很可惜，登山当日能见度不是很好。</figcaption>
+<figcaption>
+
+很可惜，登山当日能见度不是很好。
+
+</figcaption>
 </figure>
 
 
@@ -1651,7 +1983,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![不知道是啥别墅](../../assets/posts/truly-asia-exp/7dd852fa5826.webp)
 
-<figcaption>不知道是啥别墅</figcaption>
+<figcaption>
+
+不知道是啥别墅
+
+</figcaption>
 </figure>
 
 
@@ -1664,7 +2000,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![真的很陡！](../../assets/posts/truly-asia-exp/f60a0a9f5216.webp)
 
-<figcaption>真的很陡！</figcaption>
+<figcaption>
+
+真的很陡！
+
+</figcaption>
 </figure>
 
 
@@ -1686,7 +2026,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![葫芦娃？](../../assets/posts/truly-asia-exp/2a685929d72f.webp)
 
-<figcaption>葫芦娃？</figcaption>
+<figcaption>
+
+葫芦娃？
+
+</figcaption>
 </figure>
 
 
@@ -1700,9 +2044,13 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 <figure class="notion-figure">
 
-![山顶上的店里的悠闲的猫猫\~](../../assets/posts/truly-asia-exp/5197cf152028.webp)
+![山顶上的店里的悠闲的猫猫~](../../assets/posts/truly-asia-exp/5197cf152028.webp)
 
-<figcaption>山顶上的店里的悠闲的猫猫\~</figcaption>
+<figcaption>
+
+山顶上的店里的悠闲的猫猫\~
+
+</figcaption>
 </figure>
 
 
@@ -1718,7 +2066,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![山顶景象，左侧即为倾斜电梯，前方即为升旗山](../../assets/posts/truly-asia-exp/561bc8cf26cd.webp)
 
-<figcaption>山顶景象，左侧即为倾斜电梯，前方即为升旗山</figcaption>
+<figcaption>
+
+山顶景象，左侧即为倾斜电梯，前方即为升旗山
+
+</figcaption>
 </figure>
 
 
@@ -1727,7 +2079,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![高达30多米、俯瞰众生的巨大青铜观音圣像。真的很壮观！](../../assets/posts/truly-asia-exp/51dce24c0cfe.webp)
 
-<figcaption>高达30多米、俯瞰众生的巨大青铜观音圣像。真的很壮观！</figcaption>
+<figcaption>
+
+高达30多米、俯瞰众生的巨大青铜观音圣像。真的很壮观！
+
+</figcaption>
 </figure>
 
 
@@ -1743,7 +2099,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![很有日本神社感的颜色](../../assets/posts/truly-asia-exp/ae3eb659fc42.webp)
 
-<figcaption>很有日本神社感的颜色</figcaption>
+<figcaption>
+
+很有日本神社感的颜色
+
+</figcaption>
 </figure>
 
 
@@ -1759,7 +2119,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![很中国风的配色](../../assets/posts/truly-asia-exp/a5965ac367ed.webp)
 
-<figcaption>很中国风的配色</figcaption>
+<figcaption>
+
+很中国风的配色
+
+</figcaption>
 </figure>
 
 
@@ -1805,7 +2169,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![客厅，上面是没有顶的，方便采光](../../assets/posts/truly-asia-exp/4d5b3f449abb.webp)
 
-<figcaption>客厅，上面是没有顶的，方便采光</figcaption>
+<figcaption>
+
+客厅，上面是没有顶的，方便采光
+
+</figcaption>
 </figure>
 
 
@@ -1821,7 +2189,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![这种独特的椅子叫“鸳鸯椅”，用于谋划婚事时使用](../../assets/posts/truly-asia-exp/796f894101a3.webp)
 
-<figcaption>这种独特的椅子叫“鸳鸯椅”，用于谋划婚事时使用</figcaption>
+<figcaption>
+
+这种独特的椅子叫“鸳鸯椅”，用于谋划婚事时使用
+
+</figcaption>
 </figure>
 
 
@@ -1837,7 +2209,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![藏品之限量版玩偶](../../assets/posts/truly-asia-exp/347180821c3b.webp)
 
-<figcaption>藏品之限量版玩偶</figcaption>
+<figcaption>
+
+藏品之限量版玩偶
+
+</figcaption>
 </figure>
 
 
@@ -1853,7 +2229,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![主餐厅](../../assets/posts/truly-asia-exp/1cf7db174dba.webp)
 
-<figcaption>主餐厅</figcaption>
+<figcaption>
+
+主餐厅
+
+</figcaption>
 </figure>
 
 
@@ -1873,9 +2253,13 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 <figure class="notion-figure">
 
-![藏品之\[珠绣\](https://baike.baidu.com/item/%E7%8F%A0%E7%BB%A3/10951934)。](../../assets/posts/truly-asia-exp/57166a9847d1.webp)
+![藏品之珠绣。](../../assets/posts/truly-asia-exp/57166a9847d1.webp)
 
-<figcaption>藏品之[珠绣](https://baike.baidu.com/item/%E7%8F%A0%E7%BB%A3/10951934)。</figcaption>
+<figcaption>
+
+藏品之[珠绣](https://baike.baidu.com/item/%E7%8F%A0%E7%BB%A3/10951934)。
+
+</figcaption>
 </figure>
 
 
@@ -1911,9 +2295,13 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 <figure class="notion-figure">
 
-![\[点翠\](https://zh.wikipedia.org/zh-cn/%E7%82%B9%E7%BF%A0)的头饰。用翠鸟羽毛镶嵌于金属底座上，是一种十分贵族、美丽但是残忍的（传统工艺被认为需要从活鸟身上拔取羽毛）工艺品。](../../assets/posts/truly-asia-exp/81819406dff7.webp)
+![点翠的头饰。用翠鸟羽毛镶嵌于金属底座上，是一种十分贵族、美丽但是残忍的（传统工艺被认为需要从活鸟身上拔取羽毛）工艺品。](../../assets/posts/truly-asia-exp/81819406dff7.webp)
 
-<figcaption>[点翠](https://zh.wikipedia.org/zh-cn/%E7%82%B9%E7%BF%A0)的头饰。用翠鸟羽毛镶嵌于金属底座上，是一种十分贵族、美丽但是残忍的（传统工艺被认为需要从活鸟身上拔取羽毛）工艺品。</figcaption>
+<figcaption>
+
+[点翠](https://zh.wikipedia.org/zh-cn/%E7%82%B9%E7%BF%A0)的头饰。用翠鸟羽毛镶嵌于金属底座上，是一种十分贵族、美丽但是残忍的（传统工艺被认为需要从活鸟身上拔取羽毛）工艺品。
+
+</figcaption>
 </figure>
 
 
@@ -1929,7 +2317,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![我忘了是啥衣服了，反正放这了ε=ε=ε=┏(゜ロ゜;)┛](../../assets/posts/truly-asia-exp/dcaebbb14e1a.webp)
 
-<figcaption>我忘了是啥衣服了，反正放这了ε=ε=ε=┏(゜ロ゜;)┛</figcaption>
+<figcaption>
+
+我忘了是啥衣服了，反正放这了ε=ε=ε=┏(゜ロ゜;)┛
+
+</figcaption>
 </figure>
 
 
@@ -1962,7 +2354,11 @@ Kota Jail顾名思义就是一个监狱景点，他改造自之前的监狱，�
 
 ![祠堂](../../assets/posts/truly-asia-exp/1d09db54c3a0.webp)
 
-<figcaption>祠堂</figcaption>
+<figcaption>
+
+祠堂
+
+</figcaption>
 </figure>
 
 

@@ -35,6 +35,10 @@ function unescapeHtmlAttr(value: string): string {
 
 function escapeMarkdownAlt(value: string): string {
   return value
+    // Strip Markdown links [label](url) -> label so alt text stays readable.
+    .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
+    // Unescape common markdown escapes before re-escaping brackets.
+    .replace(/\\([\\`*_{}[\]()#+\-.!~])/g, '$1')
     .replaceAll('\n', ' ')
     .replaceAll('[', '\\[')
     .replaceAll(']', '\\]')
@@ -72,14 +76,44 @@ async function runWithLimit<T>(
 
 /**
  * Normalizes Notion-flavored Markdown v2 tags into semantic HTML/Markdown that
- * Astro renders cleanly without client-side JavaScript.
+ * Astro renders cleanly without client-side JavaScript (except tiny tab switching).
+ * Called strictly on non-code-block segments so fenced code examples stay intact.
  */
 function normalizeNotionTags(markdown: string, warn: (msg: string) => void): string {
-  let result = markdown.replace(/\r\n/g, '\n');
+  let result = markdown;
 
   // Remove empty spacer tags and Notion's inline TOC (PostLayout provides a sticky TOC).
   result = result.replace(/^\s*<p\s*\/>\s*$/gm, '');
   result = result.replace(/^\s*<table-of-contents\b[^>]*\/>\s*$/gm, '');
+
+  // Unwrap Notion v2 <p>...</p> blocks so CommonMark and remark-math parse inline syntax inside.
+  result = result.replace(
+    /^([ \t]*)<p>([ \t]*\n)?([\s\S]*?)(\n[ \t]*)?<\/p>[ \t]*$/gm,
+    (_full, indent: string, _leadNl: string | undefined, inner: string) => {
+      const lines = inner
+        .replace(/^\n+|\n+$/g, '')
+        .split('\n')
+        .map((line) => {
+          const stripped = line.trimEnd();
+          if (!stripped.trim()) return '';
+          if (indent && !stripped.startsWith(indent)) {
+            return `${indent}${stripped.trimStart()}`;
+          }
+          return stripped;
+        });
+      return lines.join('\n');
+    },
+  );
+
+  // Convert colored <p color="...">...</p> blocks into div wrappers with blank lines.
+  result = result.replace(
+    /^([ \t]*)<p\s+color\s*=\s*(?:"([^"]*)"|'([^']*)')[^>]*>([\s\S]*?)<\/p>[ \t]*$/gm,
+    (_full, _indent: string, doubleVal: string, singleVal: string, inner: string) => {
+      const colorName = (doubleVal ?? singleVal ?? '').replace(/[^a-z0-9_-]/gi, '');
+      const body = inner.replace(/^\n+|\n+$/g, '').trim();
+      return `\n<div class="notion-color-${colorName}">\n\n${body}\n\n</div>\n`;
+    },
+  );
 
   // Convert standalone HTML heading blocks <h1>...</h1>..<h3>...</h3> to Markdown headings for TOC.
   result = result.replace(
@@ -124,6 +158,42 @@ function normalizeNotionTags(markdown: string, warn: (msg: string) => void): str
     return `\n<div class="notion-column"${style}>\n\n`;
   });
   result = result.replace(/<\/column>/g, '\n\n</div>\n');
+
+  // Convert <tabs><tab icon="...">Title\n\nBody</tab></tabs>
+  result = result.replace(
+    /<tabs\b[^>]*>([\s\S]*?)<\/tabs>/g,
+    (_full, tabsInner: string) => {
+      const tabs: Array<{ label: string; body: string }> = [];
+      const tabRe = /<tab\b([^>]*)>([\s\S]*?)<\/tab>/g;
+      let match: RegExpExecArray | null;
+      while ((match = tabRe.exec(tabsInner)) !== null) {
+        const attrs = parseAttributes(match[1]);
+        const inner = match[2].replace(/^\n+|\n+$/g, '');
+        const parts = inner.split(/\n{2,}/);
+        const title = (parts.shift() ?? `Tab ${tabs.length + 1}`).trim();
+        const label = attrs.icon ? `${attrs.icon} ${title}` : title;
+        const body = parts.join('\n\n').trim();
+        tabs.push({ label, body });
+      }
+      if (tabs.length === 0) return '';
+
+      const buttons = tabs
+        .map(
+          (tab, idx) =>
+            `<button type="button" class="notion-tab-btn" role="tab" aria-selected="${idx === 0 ? 'true' : 'false'}" data-tab-index="${idx}">${escapeHtmlAttr(tab.label)}</button>`,
+        )
+        .join('\n');
+
+      const panels = tabs
+        .map(
+          (tab, idx) =>
+            `<div class="notion-tab-panel" role="tabpanel" data-tab-panel="${idx}"${idx === 0 ? '' : ' hidden'}>\n\n${tab.body}\n\n</div>`,
+        )
+        .join('\n');
+
+      return `\n<div class="notion-tabs">\n<div class="notion-tab-list" role="tablist">\n${buttons}\n</div>\n${panels}\n</div>\n`;
+    },
+  );
 
   // Convert <callout icon="..." color="...">...</callout>
   result = result.replace(
@@ -172,9 +242,9 @@ function normalizeNotionTags(markdown: string, warn: (msg: string) => void): str
     );
   }
 
-  // Collapse excessive blank lines outside fenced code blocks
+  // Collapse excessive blank lines
   result = result.replace(/\n{4,}/g, '\n\n\n');
-  return result.trim();
+  return result;
 }
 
 function extractNotionPageIdFromUrl(rawUrl: string): string | null {
@@ -211,9 +281,7 @@ export async function transformNotionMarkdown(
     return resolved;
   };
 
-  let content = normalizeNotionTags(rawMarkdown, (msg) =>
-    context.warn(`[${context.slug}] ${msg}`),
-  );
+  const content = rawMarkdown.replace(/\r\n/g, '\n');
 
   const PAIRED_IMAGE_RE = /^([ \t]*)<image\b((?:[^>"']|"[^"]*"|'[^']*')*?)(?<!\/)>([\s\S]*?)<\/image>/gm;
   const SELF_CLOSING_IMAGE_RE = /^([ \t]*)<image\b((?:[^>"']|"[^"]*"|'[^']*')*?)\/>/gm;
@@ -223,7 +291,9 @@ export async function transformNotionMarkdown(
   // Split around fenced code blocks so we never mutate code examples.
   const segments = content.split(/(```[\s\S]*?```)/g);
   for (let i = 0; i < segments.length; i += 2) {
-    let segment = segments[i];
+    let segment = normalizeNotionTags(segments[i], (msg) =>
+      context.warn(`[${context.slug}] ${msg}`),
+    );
 
     // Prefetch all unique HTTP(S) image URLs in this segment with bounded concurrency (4).
     const urlsToResolve = new Set<string>();
@@ -279,7 +349,7 @@ export async function transformNotionMarkdown(
           return `${indent}![${alt}](${targetUrl})`;
         }
         if (caption) {
-          return `\n<figure class="notion-figure">\n\n![${alt}](${targetUrl})\n\n<figcaption>${caption}</figcaption>\n</figure>\n`;
+          return `\n<figure class="notion-figure">\n\n![${alt}](${targetUrl})\n\n<figcaption>\n\n${caption}\n\n</figcaption>\n</figure>\n`;
         }
         return `\n![](${targetUrl})\n`;
       },
@@ -324,15 +394,18 @@ export async function transformNotionMarkdown(
       },
     );
 
-    // 5. Rewrite internal Notion page links: [text](https://www.notion.so/...)
+    // 5. Trim accidental whitespace around Markdown link URLs and rewrite internal Notion page links
     segment = segment.replace(
-      /(?<!\!)\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g,
+      /(?<!\!)\[([^\]]+)\]\(\s*(https?:\/\/[^\s)]+?)\s*\)/g,
       (fullMatch, text: string, url: string) => {
         const targetId = extractNotionPageIdFromUrl(url);
-        if (!targetId) return fullMatch;
-        const targetSlug = context.publishedSlugByPageId.get(targetId);
-        if (!targetSlug) return fullMatch;
-        return `[${text}](/posts/${targetSlug})`;
+        if (targetId) {
+          const targetSlug = context.publishedSlugByPageId.get(targetId);
+          if (targetSlug) {
+            return `[${text}](/posts/${targetSlug})`;
+          }
+        }
+        return fullMatch === `[${text}](${url})` ? fullMatch : `[${text}](${url})`;
       },
     );
 
@@ -340,7 +413,7 @@ export async function transformNotionMarkdown(
   }
 
   return {
-    markdown: `${segments.join('')}\n`,
+    markdown: `${segments.join('').trim()}\n`,
     assetRelKeys: [...assetRelKeys],
   };
 }

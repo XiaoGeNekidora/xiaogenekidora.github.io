@@ -137,13 +137,75 @@ describe('markdown transformer', () => {
     expect(result.markdown).toContain('<div class="notion-columns">');
     expect(result.markdown).toContain('<div class="notion-column" style="--col-ratio: 50">');
     expect(result.markdown).toContain(
-      '<figure class="notion-figure">\n\n![左边配图 \\[note\\]](../../assets/posts/v2-post/left.webp)\n\n<figcaption>左边配图 [note]</figcaption>\n</figure>',
+      '<figure class="notion-figure">\n\n![左边配图 \\[note\\]](../../assets/posts/v2-post/left.webp)\n\n<figcaption>\n\n左边配图 [note]\n\n</figcaption>\n</figure>',
     );
     expect(result.markdown).toContain(
-      '<figure class="notion-figure">\n\n![右边配图](../../assets/posts/v2-post/right.webp)\n\n<figcaption>右边配图</figcaption>\n</figure>',
+      '<figure class="notion-figure">\n\n![右边配图](../../assets/posts/v2-post/right.webp)\n\n<figcaption>\n\n右边配图\n\n</figcaption>\n</figure>',
     );
     expect(result.markdown).toContain('<blockquote class="notion-quote">');
     expect(result.markdown).toContain('[https://github.com/example/repo](https://github.com/example/repo)');
+  });
+
+  it('unwraps <p> tags for inline math, parses links inside <figcaption>, trims spaced hrefs, converts <tabs>, and protects code blocks', async () => {
+    const raw = [
+      '<p>',
+      'It is known that $x>0, x<0$,and $\\mathbb{P}\\in ZJS$ we see: ',
+      '</p>',
+      '',
+      '- Bullet item',
+      '  <p>',
+      '  Nested paragraph with $a+b=c$',
+      '  </p>',
+      '',
+      '<image source="https://prod-files-secure.s3.us-west-2.amazonaws.com/ws/cendol.webp?X-Amz-Signature=1">',
+      '[Cendol](https://zh.wikipedia.org/wiki/%E7%85%8E%E8%95%8A)：一种冰品',
+      '</image>',
+      '',
+      'Spaced link: [Example]( https://example.com/a )',
+      '',
+      '<tabs>',
+      '<tab icon="🫢">',
+      '选项卡 1',
+      '',
+      '内容 1',
+      '</tab>',
+      '<tab icon="🙂">',
+      '选项卡 2',
+      '',
+      '内容 2',
+      '</tab>',
+      '</tabs>',
+      '',
+      '```html',
+      '<p>Keep literal inside code block</p>',
+      '<tabs><tab>Literal</tab></tabs>',
+      '```',
+    ].join('\n');
+
+    const result = await transformNotionMarkdown(raw, {
+      slug: 'math-and-tabs',
+      publishedSlugByPageId: new Map(),
+      resolveAsset: async () => ({
+        kind: 'local',
+        relativePath: '../../assets/posts/math-and-tabs/cendol.webp',
+        assetRelKey: 'math-and-tabs/cendol.webp',
+        cacheHit: true,
+      }),
+      warn: () => {},
+    });
+
+    expect(result.markdown).toContain('It is known that $x>0, x<0$,and $\\mathbb{P}\\in ZJS$ we see:');
+    expect(result.markdown).not.toContain('\n<p>\n');
+    expect(result.markdown).toContain('  Nested paragraph with $a+b=c$');
+    expect(result.markdown).toContain(
+      '<figure class="notion-figure">\n\n![Cendol：一种冰品](../../assets/posts/math-and-tabs/cendol.webp)\n\n<figcaption>\n\n[Cendol](https://zh.wikipedia.org/wiki/%E7%85%8E%E8%95%8A)：一种冰品\n\n</figcaption>\n</figure>',
+    );
+    expect(result.markdown).toContain('Spaced link: [Example](https://example.com/a)');
+    expect(result.markdown).toContain('<div class="notion-tabs">');
+    expect(result.markdown).toContain('data-tab-index="0"');
+    expect(result.markdown).toContain('data-tab-panel="1" hidden');
+    expect(result.markdown).toContain('<p>Keep literal inside code block</p>');
+    expect(result.markdown).toContain('<tabs><tab>Literal</tab></tabs>');
   });
 
   it('builds safely quoted YAML frontmatter', () => {

@@ -122,3 +122,27 @@ const showUpdated =
     <TableOfContents headings={headings} />
   </div>
 </BaseLayout>
+
+<script is:inline>
+  (function () {
+    document.querySelectorAll('.notion-tabs').forEach(function (group) {
+      const buttons = group.querySelectorAll('[role="tab"]');
+      const panels = group.querySelectorAll('[role="tabpanel"]');
+      buttons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const idx = btn.getAttribute('data-tab-index');
+          buttons.forEach(function (b) {
+            b.setAttribute('aria-selected', b === btn ? 'true' : 'false');
+          });
+          panels.forEach(function (p) {
+            if (p.getAttribute('data-tab-panel') === idx) {
+              p.removeAttribute('hidden');
+            } else {
+              p.setAttribute('hidden', '');
+            }
+          });
+        });
+      });
+    });
+  })();
+</script>
