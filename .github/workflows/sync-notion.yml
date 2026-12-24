@@ -36,6 +36,7 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       changed: ${{ steps.commit.outputs.changed }}
+      commit_sha: ${{ steps.commit.outputs.commit_sha }}
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -79,6 +80,7 @@ jobs:
             echo "No Notion content changes detected. Skipping build & deploy."
             echo "changed=false" >> "$GITHUB_OUTPUT"
           fi
+          echo "commit_sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
 
   build:
     name: Build Astro Site
@@ -89,6 +91,7 @@ jobs:
       - name: Checkout latest repository
         uses: actions/checkout@v4
         with:
+          ref: ${{ needs.sync.outputs.commit_sha || github.ref_name }}
           fetch-depth: 1
 
       - name: Setup Node.js
