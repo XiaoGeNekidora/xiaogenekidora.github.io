@@ -506,13 +506,6 @@ a.lang-badge:hover {
   gap: 1.15rem;
 }
 
-@media (min-width: 1024px) {
-  .home-sidebar {
-    position: sticky;
-    top: 88px;
-  }
-}
-
 .sidebar-card {
   padding: 1.1rem 1.15rem;
   background: var(--surface);
