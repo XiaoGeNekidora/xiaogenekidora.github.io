@@ -2,7 +2,7 @@
 title: "Asynchronous game development"
 slug: "async-game-dev"
 publishedAt: "2026-11-14T03:20:00.000Z"
-updatedAt: "2026-12-24T04:42:00.000Z"
+updatedAt: "2026-12-24T12:32:00.000Z"
 languages:
   - "中文"
 tags:

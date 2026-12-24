@@ -2,11 +2,12 @@
 title: "南京大学 古典日语体验收获"
 slug: "ancient-japanese"
 publishedAt: "2026-12-22T08:57:00.000Z"
-updatedAt: "2026-12-24T04:33:00.000Z"
+updatedAt: "2026-12-24T12:29:00.000Z"
 languages:
   - "中文"
 tags:
   - "Japanese"
+  - "Lecture"
 notionId: "f4b000f0-b096-83eb-95c6-016a1e472b84"
 ---
 

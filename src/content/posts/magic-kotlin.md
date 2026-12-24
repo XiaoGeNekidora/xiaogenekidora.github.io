@@ -2,11 +2,12 @@
 title: "魔法Kotlin"
 slug: "magic-kotlin"
 publishedAt: "2026-05-05T05:49:00.000Z"
-updatedAt: "2026-12-24T04:41:00.000Z"
+updatedAt: "2026-12-24T12:30:00.000Z"
 languages:
   - "中文"
 tags:
   - "Kotlin"
+  - "PL"
 notionId: "357000f0-b096-8067-9e2c-eb7640b7c8c2"
 ---
 

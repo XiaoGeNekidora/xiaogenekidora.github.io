@@ -2,12 +2,13 @@
 title: "什么叫你的母语是Kotlin？"
 slug: "kotlin-native"
 publishedAt: "2026-05-05T03:28:00.000Z"
-updatedAt: "2026-12-24T04:42:00.000Z"
+updatedAt: "2026-12-24T12:30:00.000Z"
 languages:
   - "中文"
 tags:
   - "Kotlin"
   - "Linguistic"
+  - "PL"
 notionId: "357000f0-b096-80fa-b682-c7ba82c841bc"
 ---
 
