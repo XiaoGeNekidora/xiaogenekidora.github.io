@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Minimalist microchip / CPU die with symmetrical pins and circuit traces -->
+  <rect x="64" y="64" width="128" height="128" rx="22" stroke-width="11"/>
+  <rect x="94" y="94" width="68" height="68" rx="10" stroke-width="8"/>
+  <!-- Circuit traces inside core -->
+  <path d="M112 128 H144" stroke-width="7"/>
+  <path d="M128 112 V144" stroke-width="7"/>
+  <circle cx="128" cy="128" r="7" fill="#000" stroke="none"/>
+  <!-- Top pins -->
+  <line x1="94" y1="34" x2="94" y2="62" stroke-width="10"/>
+  <line x1="128" y1="34" x2="128" y2="62" stroke-width="10"/>
+  <line x1="162" y1="34" x2="162" y2="62" stroke-width="10"/>
+  <!-- Bottom pins -->
+  <line x1="94" y1="194" x2="94" y2="222" stroke-width="10"/>
+  <line x1="128" y1="194" x2="128" y2="222" stroke-width="10"/>
+  <line x1="162" y1="194" x2="162" y2="222" stroke-width="10"/>
+  <!-- Left pins -->
+  <line x1="34" y1="94" x2="62" y2="94" stroke-width="10"/>
+  <line x1="34" y1="128" x2="62" y2="128" stroke-width="10"/>
+  <line x1="34" y1="162" x2="62" y2="162" stroke-width="10"/>
+  <!-- Right pins -->
+  <line x1="194" y1="94" x2="222" y2="94" stroke-width="10"/>
+  <line x1="194" y1="128" x2="222" y2="128" stroke-width="10"/>
+  <line x1="194" y1="162" x2="222" y2="162" stroke-width="10"/>
+  <!-- Corner diagonal accents -->
+  <circle cx="79" cy="79" r="4" fill="#000" stroke="none" opacity="0.5"/>
+  <circle cx="177" cy="177" r="4" fill="#000" stroke="none" opacity="0.5"/>
+</svg>

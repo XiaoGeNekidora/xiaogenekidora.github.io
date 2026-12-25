@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Minimalist Competitive Programming trophy cup with < /> emblem and lightning sparkle -->
+  <!-- Cup body -->
+  <path d="M74 60 H182 V110 C182 146 158 168 128 168 C98 168 74 146 74 110 Z" stroke-width="11"/>
+  <!-- Left handle -->
+  <path d="M74 78 H50 C42 78 38 84 40 94 C43 116 56 128 76 130" stroke-width="10"/>
+  <!-- Right handle -->
+  <path d="M182 78 H206 C214 78 218 84 216 94 C213 116 200 128 180 130" stroke-width="10"/>
+  <!-- Stem & pedestal -->
+  <line x1="128" y1="168" x2="128" y2="198" stroke-width="11"/>
+  <path d="M96 198 H160 L168 216 H88 Z" stroke-width="10"/>
+  <!-- Code brackets < /> inside cup -->
+  <path d="M110 98 L96 112 L110 126" stroke-width="9"/>
+  <path d="M146 98 L160 112 L146 126" stroke-width="9"/>
+  <line x1="134" y1="95" x2="122" y2="129" stroke-width="8"/>
+  <!-- Top sparkle / crown accent -->
+  <path d="M128 24 L132 36 L144 40 L132 44 L128 56 L124 44 L112 40 L124 36 Z" fill="#000" stroke="none"/>
+  <circle cx="92" cy="40" r="4" fill="#000" stroke="none" opacity="0.55"/>
+  <circle cx="164" cy="40" r="4" fill="#000" stroke="none" opacity="0.55"/>
+</svg>

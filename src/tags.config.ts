@@ -50,6 +50,9 @@ export const TAG_META: Record<string, TagMeta> = {
   OBCYSIO: { color: '#F97316', pattern: 'obcysio.png' },
   Kotlin: { color: '#7F52FF', pattern: 'kotlin.svg' },
   Gamedev: { color: '#E11D48', pattern: 'gamedev.png' },
+  CP: { color: '#DC2626', pattern: 'cp.svg' },
+  'For the fun!': { color: '#D946EF', pattern: 'for-the-fun.svg' },
+  'Other Tech': { color: '#65A30D', pattern: 'other-tech.svg' },
   Test: { color: '#4F46E5', pattern: 'test.svg' },
 };
 

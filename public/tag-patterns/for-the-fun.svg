@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Minimalist party popper cone bursting with stars, sparkles, and confetti ribbons -->
+  <!-- Popper cone body -->
+  <path d="M46 210 L86 112 L144 170 Z" stroke-width="11"/>
+  <!-- Diagonal stripes on cone -->
+  <line x1="72" y1="146" x2="110" y2="184" stroke-width="8"/>
+  <line x1="60" y1="176" x2="80" y2="196" stroke-width="8"/>
+  <!-- Curling confetti ribbons -->
+  <path d="M126 122 C136 96, 160 100, 158 76 C156 58, 174 52, 186 44" stroke-width="9"/>
+  <path d="M148 144 C172 134, 176 154, 198 146 C210 142, 218 130, 222 122" stroke-width="9"/>
+  <path d="M108 100 C98 76, 114 66, 108 42" stroke-width="8"/>
+  <!-- Crisp four-point stars -->
+  <path d="M196 68 L201 82 L215 87 L201 92 L196 106 L191 92 L177 87 L191 82 Z" fill="#000" stroke="none"/>
+  <path d="M138 40 L142 50 L152 54 L142 58 L138 68 L134 58 L124 54 L134 50 Z" fill="#000" stroke="none"/>
+  <path d="M192 178 L195 186 L203 189 L195 192 L192 200 L189 192 L181 189 L189 186 Z" fill="#000" stroke="none"/>
+  <!-- Confetti dots & small dash -->
+  <circle cx="170" cy="116" r="6" fill="#000" stroke="none"/>
+  <circle cx="80" cy="64" r="5" fill="#000" stroke="none" opacity="0.7"/>
+  <circle cx="216" cy="158" r="5" fill="#000" stroke="none" opacity="0.7"/>
+  <circle cx="158" cy="186" r="4.5" fill="#000" stroke="none" opacity="0.6"/>
+  <line x1="208" y1="38" x2="218" y2="30" stroke-width="7" opacity="0.7"/>
+</svg>
