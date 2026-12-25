@@ -237,4 +237,33 @@ describe('markdown transformer', () => {
     expect(fm).toContain('cover: "../../assets/posts/safe-title/cover.webp"');
     expect(fm).toContain('- "中文标签"');
   });
+
+  it('unescapes Notion-escaped ruby/rt/rp tags in prose and tables without touching code or math inequalities', async () => {
+    const raw = [
+      '| 音 | 例 |',
+      '| --- | --- |',
+      '| \\<ruby>呉音\\<rt>ごおん\\</rt>\\</ruby> | \\<ruby>経文\\<rp>(\\</rp>\\<rt>きょうもん\\</rt>\\<rp>)\\</rp>\\</ruby> |',
+      '',
+      'Inequality stays literal: 1\\<a\\<b\\<p',
+      '',
+      'Inline code stays literal: `\\<ruby>呉音\\<rt>ごおん\\</rt>\\</ruby>`',
+      '',
+      '```html',
+      '\\<ruby>漢音\\<rt>かんおん\\</rt>\\</ruby>',
+      '```',
+    ].join('\n');
+
+    const result = await transformNotionMarkdown(raw, {
+      slug: 'ruby-test',
+      publishedSlugByPageId: new Map(),
+      resolveAsset: async (url) => ({ kind: 'external', url }),
+      warn: () => {},
+    });
+
+    expect(result.markdown).toContain('<ruby>呉音<rt>ごおん</rt></ruby>');
+    expect(result.markdown).toContain('<ruby>経文<rp>(</rp><rt>きょうもん</rt><rp>)</rp></ruby>');
+    expect(result.markdown).toContain('1\\<a\\<b\\<p');
+    expect(result.markdown).toContain('`\\<ruby>呉音\\<rt>ごおん\\</rt>\\</ruby>`');
+    expect(result.markdown).toContain('\\<ruby>漢音\\<rt>かんおん\\</rt>\\</ruby>');
+  });
 });

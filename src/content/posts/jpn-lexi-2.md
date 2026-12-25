@@ -11,7 +11,7 @@ tags:
 notionId: "440000f0-b096-81a1-8668-ffcc83901290"
 ---
 
-> \<ruby>文化\<rt>ぶんか\</rt>\</ruby>の\<ruby>発達\<rt>はったつ\</rt>\</ruby>に\<ruby>応\<rt>おう\</rt>\</ruby>じて\<ruby>語彙\<rt>ごい\</rt>\</ruby>も\<ruby>変化\<rt>へんか\</rt>\</ruby>する<br />随着文化的发展，词汇也在发展
+> <ruby>文化<rt>ぶんか</rt></ruby>の<ruby>発達<rt>はったつ</rt></ruby>に<ruby>応<rt>おう</rt></ruby>じて<ruby>語彙<rt>ごい</rt></ruby>も<ruby>変化<rt>へんか</rt></ruby>する<br />随着文化的发展，词汇也在发展
 
 # 日语的分代
 

@@ -21,9 +21,9 @@ Noyuki 「这其中漢音是最多的，而其他两者更多的是佛教相关�
 
 | 音 | 経 | 行 | 頭 |
 | --- | --- | --- | --- |
-| \<ruby>呉音\<rt>ごおん\</rt>\</ruby>（５−６世紀） | \<ruby>経文\<rt>きょうもん\</rt>\</ruby> | \<ruby>修行\<rt>しゅぎょう\</rt>\</ruby> | \<ruby>頭脳\<rt>ずのう\</rt>\</ruby> |
-| \<ruby>漢音\<rt>かんおん\</rt>\</ruby>（７−８世紀） | \<ruby>経験\<rt>けいけん\</rt>\</ruby> | \<ruby>孝行\<rt>こうこう\</rt>\</ruby> | \<ruby>頭角\<rt>とうかく\</rt>\</ruby> |
-| \<ruby>唐音\<rt>とうおん\</rt>\</ruby>（鎌倉ー江戸） | \<ruby>看経\<rt>かんきょう\</rt>\</ruby> | \<ruby>行燈\<rt>あんどん\</rt>\</ruby> | \<ruby>饅頭\<rt>まんじゅう\</rt>\</ruby> |
+| <ruby>呉音<rt>ごおん</rt></ruby>（５−６世紀） | <ruby>経文<rt>きょうもん</rt></ruby> | <ruby>修行<rt>しゅぎょう</rt></ruby> | <ruby>頭脳<rt>ずのう</rt></ruby> |
+| <ruby>漢音<rt>かんおん</rt></ruby>（７−８世紀） | <ruby>経験<rt>けいけん</rt></ruby> | <ruby>孝行<rt>こうこう</rt></ruby> | <ruby>頭角<rt>とうかく</rt></ruby> |
+| <ruby>唐音<rt>とうおん</rt></ruby>（鎌倉ー江戸） | <ruby>看経<rt>かんきょう</rt></ruby> | <ruby>行燈<rt>あんどん</rt></ruby> | <ruby>饅頭<rt>まんじゅう</rt></ruby> |
 
 Noyuki 「不难发现，汉音中的音确实是最常用的，生活中组成汉字词的也大多数用的是汉音。不知道Midori觉得哪个的发音最像现代汉语呢～」
 

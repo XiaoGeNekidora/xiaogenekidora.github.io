@@ -234,6 +234,17 @@ function normalizeNotionTags(markdown: string, warn: (msg: string) => void): str
     },
   );
 
+  // Unescape ruby-family HTML tags that Notion Markdown v2 exports with a leading backslash
+  // (e.g. `\<ruby>呉音\<rt>ごおん\</rt>\</ruby>`), leaving inline code and non-ruby escapes intact.
+  result = result
+    .split(/(`[^`\n]+`)/g)
+    .map((segment, idx) =>
+      idx % 2 === 0
+        ? segment.replace(/\\<(\/?(?:ruby|rt|rp|rb)(?:\s[^>]*)?)>/gi, '<$1>')
+        : segment,
+    )
+    .join('');
+
   // Warn about <unknown .../> blocks instead of failing silently
   const unknownMatches = result.match(/<unknown\b[^>]*\/?>/g);
   if (unknownMatches && unknownMatches.length > 0) {

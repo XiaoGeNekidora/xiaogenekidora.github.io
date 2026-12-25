@@ -27,7 +27,7 @@ Midori：龙族，喜欢推理。为了破译古代精灵的语言，正在加�
 
 Noyuki 「今天我们开始学习日语词汇学。词汇学是语言学的一部分。在一般的语言学中，我们主要研究以下内容：音声学vs音韻論、意味論vs語用論、形態論vs統語論。因为日语是一种使用汉字的语言，我们还会研究文字vs表記。对了，Midori，你知道这些词怎么读吗？」
 
-Midori「\<ruby>音声学\<rt>おんせいがく\</rt>\</ruby>、\<ruby>音韻論\<rt>おんいんろん\</rt>\</ruby>、\<ruby>意味論\<rt>いみろん\</rt>\</ruby>、\<ruby>語用論\<rt>ごようろん\</rt>\</ruby>、\<ruby>形態論\<rt>けいたいろん\</rt>\</ruby>、\<ruby>統語論\<rt>とうごろん\</rt>\</ruby>、\<ruby>文字\<rt>もじ\</rt>\</ruby>、\<ruby>表記\<rt>ひょうき\</rt>\</ruby>？」
+Midori「<ruby>音声学<rt>おんせいがく</rt></ruby>、<ruby>音韻論<rt>おんいんろん</rt></ruby>、<ruby>意味論<rt>いみろん</rt></ruby>、<ruby>語用論<rt>ごようろん</rt></ruby>、<ruby>形態論<rt>けいたいろん</rt></ruby>、<ruby>統語論<rt>とうごろん</rt></ruby>、<ruby>文字<rt>もじ</rt></ruby>、<ruby>表記<rt>ひょうき</rt></ruby>？」
 
 Noyuki「はい、全部正解です～Midori，你对日语了解的挺多的嘛。那么我们来讲一下这些高级汉字词的意思吧。」
 

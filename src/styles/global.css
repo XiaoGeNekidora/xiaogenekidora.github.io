@@ -1157,6 +1157,20 @@ a.pagination-page:hover {
   }
 }
 
+/* Ruby / furigana typography */
+ruby {
+  ruby-position: over;
+  ruby-align: center;
+}
+
+rt {
+  font-size: 0.6em;
+  line-height: 1.1;
+  font-weight: 400;
+  color: var(--text-muted);
+  user-select: none;
+}
+
 /* Footer */
 .site-footer {
   position: relative;
