@@ -73,11 +73,11 @@ describe('post preview extractor & renderer', () => {
     expect(longRes.markdown).toBe('Before long code.');
   });
 
-  it('renders sanitized rich HTML with KaTeX math, demoted headings, and non-clickable links', async () => {
+  it('renders sanitized rich HTML with KaTeX math, demoted headings, and clickable links', async () => {
     const body = [
       '# Section Title',
       '',
-      'See [docs](https://example.com) and $x > 0$.',
+      'See [docs](https://example.com), [internal](/posts/demo), and $x > 0$.',
       '',
       '> Quoted note',
     ].join('\n');
@@ -85,8 +85,11 @@ describe('post preview extractor & renderer', () => {
     const rendered = await renderPostPreview(body);
     expect(rendered.html).toContain('class="preview-heading preview-h1"');
     expect(rendered.html).not.toContain('<h1');
-    expect(rendered.html).toContain('class="preview-link"');
-    expect(rendered.html).not.toContain('<a ');
+    expect(rendered.html).toMatch(
+      /<a\b[^>]*href="https:\/\/example\.com"[^>]*class="preview-link"[^>]*target="_blank"[^>]*rel="noopener noreferrer"[^>]*>docs<\/a>/,
+    );
+    expect(rendered.html).toMatch(/<a\b[^>]*href="\/posts\/demo"[^>]*class="preview-link"[^>]*>internal<\/a>/);
+    expect(rendered.html).not.toMatch(/href="\/posts\/demo"[^>]*target="_blank"/);
     expect(rendered.html).toContain('class="katex"');
     expect(rendered.html).toContain('<blockquote>');
   });

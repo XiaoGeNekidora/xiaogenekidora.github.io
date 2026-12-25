@@ -275,8 +275,6 @@ img {
   color: var(--text-muted);
   max-height: 30rem;
   overflow: hidden;
-  pointer-events: none;
-  user-select: none;
 }
 
 .post-card-preview-body > :first-child {
@@ -356,6 +354,12 @@ img {
   text-decoration: underline;
   text-underline-offset: 2px;
   text-decoration-thickness: 1px;
+  transition: opacity 0.15s ease;
+}
+
+.post-card-preview-body .preview-link:hover {
+  opacity: 0.8;
+  text-decoration-thickness: 1.5px;
 }
 
 .post-card-preview-body .katex-display {
@@ -379,6 +383,7 @@ img {
   position: absolute;
   inset-inline: 0;
   bottom: 0;
+  z-index: 2;
   justify-content: center;
   pointer-events: none;
 }

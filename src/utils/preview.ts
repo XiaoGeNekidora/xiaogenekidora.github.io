@@ -298,10 +298,40 @@ function rehypePreviewSanitize() {
           className: ['preview-heading', `preview-${tag}`],
         };
       } else if (tag === 'a') {
-        node.tagName = 'span';
-        node.properties = {
-          className: ['preview-link'],
-        };
+        const rawHref = typeof node.properties?.href === 'string' ? node.properties.href.trim() : '';
+        const isSafeHref =
+          rawHref !== '' &&
+          (/^(?:https?:|mailto:)/i.test(rawHref) ||
+            rawHref.startsWith('/') ||
+            rawHref.startsWith('#') ||
+            rawHref.startsWith('./') ||
+            rawHref.startsWith('../'));
+
+        if (!isSafeHref) {
+          node.tagName = 'span';
+          node.properties = {
+            className: ['preview-link'],
+          };
+        } else {
+          const existingClasses = Array.isArray(node.properties?.className)
+            ? node.properties.className
+            : typeof node.properties?.className === 'string'
+              ? node.properties.className.split(/\s+/).filter(Boolean)
+              : [];
+          const className = existingClasses.includes('preview-link')
+            ? existingClasses
+            : [...existingClasses, 'preview-link'];
+          const nextProps: Record<string, unknown> = {
+            ...node.properties,
+            href: rawHref,
+            className,
+          };
+          if (/^https?:\/\//i.test(rawHref)) {
+            nextProps.target = '_blank';
+            nextProps.rel = 'noopener noreferrer';
+          }
+          node.properties = nextProps;
+        }
       }
     }
 
