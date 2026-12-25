@@ -5,7 +5,8 @@ publishedAt: "2024-01-02T22:21:00.000+08:00"
 updatedAt: "2024-01-02T22:21:00.000+08:00"
 languages:
   - "中文"
-tags: []
+tags:
+  - "Other Tech"
 notionId: "440000f0-b096-8140-8f79-f74c001e294d"
 ---
 

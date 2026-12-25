@@ -7,6 +7,7 @@ languages:
   - "中文"
 tags:
   - "Diary"
+  - "CP"
 notionId: "440000f0-b096-81bd-a882-f2e58ecaeb87"
 ---
 
