@@ -15,17 +15,18 @@ export const FUN_FACTS: string[] = [
   
   // About me
   'XGN is short for XiaoGeNekidora, or XiaoGeNothing, or XiaoGeNintendo',
-  'Nekidora \'s kanji is 根来銅鑼. It is an abbr of NEko, KItsune and DORAgon. The English translates to my favorite animals: cat, fox and dragon',
+  'Nekidora is an abbr of NEko, KItsune and DORAgon. The English translates to my favorite animals: cat, fox and dragon',
+  'Nekidora can be written in kanji: 根来銅鑼',
   'My research interest is Programming Language & Type System. Does compiler count?',
   'Kotlin is my favorite programming language. It is elegant and grammarly extensive.',
   'Rust is my favorite compiled programming language.',
   '998244353 is my favorite number. A prime better than 1e9+7.',
-  'Green is my favorite color. It stands for forest, life, ..., and good-for-your-eyes!',
+  'Green is my favorite color. It stands for forest, life, ... , and good-for-your-eyes!',
   'Find me here: Blk 15 Helix House, 37 Prince George\'s Pk, Singapore 118430. Hint: I really used to live here.',
-  '',
 
   // About articles
-  'Orange boy in OBCYSIO refers to MonkeyKing',
+  'The famous competitive programming problemset <Orange Boy Can You Solve It Out> is only available on HHS Blog. Be sure to check it out at https://blog.hellholestudios.top/ !',
+  'The Orange Boy in <Orange Boy Can You Solve It Out> refers to MonkeyKing',
 
   // About my friends
   'Also check out Zzzyt!!',
