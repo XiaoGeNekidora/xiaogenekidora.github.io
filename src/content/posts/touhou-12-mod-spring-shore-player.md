@@ -7,6 +7,7 @@ languages:
   - "中文"
 tags:
   - "Release Note"
+  - "For the fun!"
 notionId: "440000f0-b096-8109-95cf-ff03d9fc0a8d"
 ---
 

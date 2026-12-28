@@ -7,6 +7,7 @@ languages:
   - "中文"
 tags:
   - "Algorithm"
+  - "CP"
 notionId: "440000f0-b096-8116-b52f-cadd12a050b5"
 ---
 

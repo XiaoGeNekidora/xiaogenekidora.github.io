@@ -6,7 +6,7 @@ updatedAt: "2019-05-01T15:05:00.000+08:00"
 languages:
   - "English"
 tags:
-  - "Develop"
+  - "Other Tech"
 notionId: "440000f0-b096-8155-a666-cc902685c652"
 ---
 
